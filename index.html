@@ -1,1592 +1,283 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="es">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-
-<title>Casa Cecilia · Mind Map Comparativo (Cecilia-V3 | CeciliaB) | CFA</title>
-
-<link rel="icon" type="image/png" href="data:image/png;base64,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">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Cecilia — Portal de Presupuestos | Constructora Flores Aburto</title>
 <style>
-
-:root {
-
-  --cfa-forest: #2D4A3E;
-
-  --cfa-forest-2: #1E3A2F;
-
-  --cfa-sage: #4A6B5B;
-
-  --cfa-lime: #6ED000;
-
-  --cfa-lime-soft: #EBF9DC;
-
-  --bg: #F2F4F1;
-
-  --bg-dot: #D3DDD7;
-
-  --surface: #FFFFFF;
-
-  --surface-2: #F7F9F7;
-
-  --ink: #11221B;
-
-  --ink-2: #4A6058;
-
-  --ink-3: #7A8F87;
-
-  --border: rgba(45, 74, 62, 0.14);
-
-  --edge: #B3C4BC;
-
-  --edge-active: #2D4A3E;
-
-  --shadow: 0 4px 16px rgba(30, 58, 47, 0.08);
-
-  --shadow-lg: 0 12px 30px rgba(30, 58, 47, 0.16);
-
-  --radius: 14px;
-
-}
-
-body.dark {
-
-  --bg: #08120F;
-
-  --bg-dot: #172B24;
-
-  --surface: #10211C;
-
-  --surface-2: #162B24;
-
-  --ink: #ECF5F1;
-
-  --ink-2: #A6C0B6;
-
-  --ink-3: #6C897E;
-
-  --border: rgba(110, 208, 0, 0.18);
-
-  --edge: #27443B;
-
-  --edge-active: #6ED000;
-
-  --shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
-
-  --shadow-lg: 0 14px 36px rgba(0, 0, 0, 0.65);
-
-}
-
-* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-
-html, body {
-
-  margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
-
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-
-  background: var(--bg); color: var(--ink);
-
-  touch-action: none; user-select: none;
-
-}
-
-.topbar {
-
-  position: fixed; top: 0; left: 0; right: 0; z-index: 40;
-
-  height: 58px; padding: 0 12px;
-
-  background: var(--cfa-forest-2); color: #fff;
-
-  display: flex; align-items: center; gap: 10px;
-
-  box-shadow: 0 2px 14px rgba(0,0,0,0.22);
-
-}
-
-.brand { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
-
-.brand-logo {
-
-  background: #fff; border-radius: 8px; padding: 3px 6px;
-
-  height: 36px; display: flex; align-items: center;
-
-}
-
-.brand-logo img { height: 28px; width: auto; display: block; }
-
-.brand-title { line-height: 1.15; }
-
-.brand-title h1 { margin: 0; font-size: 13.5px; font-weight: 700; letter-spacing: 0.2px; }
-
-.brand-title span { font-size: 10.5px; color: #C2E5D3; display: block; }
-
-.spacer { flex: 1; }
-
-.search-wrap { position: relative; width: 180px; max-width: 38vw; }
-
-.search-input {
-
-  width: 100%; height: 34px; border-radius: 99px; border: 1px solid rgba(255,255,255,0.22);
-
-  background: rgba(255,255,255,0.12); color: #fff;
-
-  padding: 0 28px 0 12px; font-size: 12.5px; outline: none;
-
-}
-
-.search-input::placeholder { color: rgba(255,255,255,0.68); }
-
-.search-input:focus { background: rgba(255,255,255,0.2); border-color: var(--cfa-lime); }
-
-.search-clear {
-
-  position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
-
-  width: 20px; height: 20px; border-radius: 50%; border: none;
-
-  background: rgba(255,255,255,0.2); color: #fff; font-size: 12px;
-
-  display: none; align-items: center; justify-content: center; cursor: pointer;
-
-}
-
-.search-results {
-
-  position: absolute; top: 40px; right: 0; width: min(320px, 88vw);
-
-  max-height: 55vh; overflow-y: auto; -webkit-overflow-scrolling: touch;
-
-  background: var(--surface); color: var(--ink);
-
-  border: 1px solid var(--border); border-radius: 12px;
-
-  box-shadow: var(--shadow-lg); display: none; z-index: 60;
-
-}
-
-.sr-item {
-
-  padding: 10px 12px; border-bottom: 1px solid var(--border); cursor: pointer;
-
-  display: flex; justify-content: space-between; align-items: center; gap: 8px;
-
-}
-
-.sr-item:last-child { border-bottom: none; }
-
-.sr-item:active, .sr-item:hover { background: var(--surface-2); }
-
-.sr-name { font-size: 12px; font-weight: 600; line-height: 1.25; }
-
-.sr-path { font-size: 10.5px; color: var(--ink-3); margin-top: 2px; }
-
-.sr-price { font-size: 12px; font-weight: 700; color: var(--cfa-forest); white-space: nowrap; }
-
-body.dark .sr-price { color: var(--cfa-lime); }
-
-
-
-.pill-btn {
-
-  height: 32px; padding: 0 10px; border-radius: 99px;
-
-  border: 1px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.12);
-
-  color: #fff; font-size: 11.5px; font-weight: 700; cursor: pointer;
-
-  display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0;
-
-}
-
-.pill-btn.active { background: var(--cfa-lime); color: var(--cfa-forest-2); border-color: var(--cfa-lime); }
-
-
-
-#viewport {
-
-  position: fixed; top: 58px; left: 0; right: 0; bottom: 0;
-
-  overflow: hidden; cursor: grab;
-
-  background-color: var(--bg);
-
-  background-image: radial-gradient(var(--bg-dot) 1.25px, transparent 1.25px);
-
-  background-size: 22px 22px;
-
-}
-
-#viewport.dragging { cursor: grabbing; }
-
-#stage { position: absolute; top: 0; left: 0; transform-origin: 0 0; will-change: transform; }
-
-#edges { position: absolute; top: 0; left: 0; overflow: visible; pointer-events: none; }
-
-.edge-path { fill: none; stroke: var(--edge); stroke-width: 2; transition: stroke .2s; }
-
-.edge-path.hl { stroke: var(--edge-active); stroke-width: 2.6; }
-
-
-
-.node {
-
-  position: absolute; left: 0; top: 0;
-
-  display: flex; align-items: center; gap: 8px;
-
-  background: var(--surface); color: var(--ink);
-
-  border: 1.5px solid var(--border); border-radius: var(--radius);
-
-  padding: 10px 12px; box-shadow: var(--shadow);
-
-  cursor: pointer; transition: box-shadow .18s ease, border-color .18s ease;
-
-}
-
-.node:hover { box-shadow: var(--shadow-lg); border-color: var(--cfa-lime); }
-
-.node.selected {
-
-  border-color: var(--cfa-lime);
-
-  box-shadow: 0 0 0 3px rgba(110, 208, 0, 0.25), var(--shadow-lg);
-
-}
-
-.node.lvl-0 {
-
-  background: linear-gradient(135deg, var(--cfa-forest-2) 0%, var(--cfa-forest) 100%);
-
-  color: #fff; border-color: var(--cfa-lime); border-width: 2px;
-
-  padding: 14px 16px;
-
-}
-
-.node.lvl-0 .n-sub { color: #C2E5D3; }
-
-.node.lvl-0 .n-price { color: var(--cfa-lime); font-size: 16px; }
-
-.node.lvl-1 { border-left-width: 5px; }
-
-.node.lvl-2 { background: var(--surface-2); }
-
-.node.lvl-3 { padding: 9px 12px; }
-
-
-
-.n-body { flex: 1; min-width: 0; }
-
-.n-top { display: flex; align-items: center; gap: 5px; margin-bottom: 3px; flex-wrap: wrap; }
-
-.n-code {
-
-  font-size: 9.5px; font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase;
-
-  padding: 1.5px 6px; border-radius: 5px;
-
-  background: rgba(45,74,62,0.10); color: var(--cfa-forest);
-
-}
-
-body.dark .n-code { background: rgba(110,208,0,0.14); color: var(--cfa-lime); }
-
-.node.lvl-0 .n-code { background: rgba(110,208,0,0.22); color: var(--cfa-lime); }
-
-.n-badge {
-
-  font-size: 9px; font-weight: 800; padding: 1.5px 5px; border-radius: 5px;
-
-  background: #FEF3C7; color: #92400E;
-
-}
-
-.n-pct { font-size: 10px; font-weight: 600; color: var(--ink-3); margin-left: auto; }
-
-.n-title {
-
-  font-size: 12.5px; font-weight: 700; line-height: 1.28;
-
-  white-space: normal; word-wrap: break-word;
-
-}
-
-.n-sub {
-
-  font-size: 10.5px; color: var(--ink-2); margin-top: 3px; line-height: 1.25;
-
-  white-space: normal;
-
-}
-
-.n-price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; margin-top: 5px; }
-
-.n-price { font-size: 13.5px; font-weight: 800; color: var(--cfa-forest); font-variant-numeric: tabular-nums; }
-
-body.dark .n-price { color: var(--cfa-lime); }
-
-.n-qty { font-size: 10.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
-
-
-
-.n-toggle {
-
-  width: 24px; height: 24px; border-radius: 50%; flex-shrink: 0;
-
-  border: 1.5px solid var(--border); background: var(--surface);
-
-  color: var(--ink); font-size: 13px; font-weight: 800;
-
-  display: flex; align-items: center; justify-content: center;
-
-}
-
-.node.lvl-0 .n-toggle { background: rgba(255,255,255,0.16); color: #fff; border-color: rgba(255,255,255,0.35); }
-
-.node.expanded > .n-toggle { background: var(--cfa-forest); color: var(--cfa-lime); border-color: var(--cfa-forest); }
-
-body.dark .node.expanded > .n-toggle { background: var(--cfa-lime); color: var(--cfa-forest-2); border-color: var(--cfa-lime); }
-
-
-
-.controls {
-
-  position: fixed; right: 12px; bottom: max(16px, env(safe-area-inset-bottom)); z-index: 35;
-
-  display: flex; flex-direction: column; gap: 6px;
-
-}
-
-.ctrl-btn {
-
-  width: 40px; height: 40px; border-radius: 12px;
-
-  border: 1px solid var(--border); background: var(--surface); color: var(--ink);
-
-  box-shadow: var(--shadow); font-size: 16px; font-weight: 700;
-
-  display: flex; align-items: center; justify-content: center; cursor: pointer;
-
-}
-
-.ctrl-btn:active { transform: scale(0.94); background: var(--cfa-lime-soft); }
-
-
-
-.hint-pill {
-
-  position: fixed; left: 12px; bottom: max(16px, env(safe-area-inset-bottom)); z-index: 30;
-
-  background: var(--surface); color: var(--ink-2);
-
-  border: 1px solid var(--border); border-radius: 99px;
-
-  padding: 7px 12px; font-size: 11px; font-weight: 600;
-
-  box-shadow: var(--shadow); display: flex; align-items: center; gap: 6px;
-
-  max-width: calc(100vw - 74px);
-
-}
-
-.hint-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--cfa-lime); flex-shrink: 0; }
-
-
-
-.sheet-backdrop {
-
-  position: fixed; inset: 0; background: rgba(0,20,15,0.35); z-index: 50;
-
-  opacity: 0; pointer-events: none; transition: opacity .2s;
-
-}
-
-.sheet-backdrop.open { opacity: 1; pointer-events: auto; }
-
-.sheet {
-
-  position: fixed; left: 50%; bottom: 0; z-index: 55;
-
-  width: min(480px, 100vw); transform: translate(-50%, 105%);
-
-  background: var(--surface); color: var(--ink);
-
-  border-radius: 20px 20px 0 0; box-shadow: var(--shadow-lg);
-
-  padding: 12px 18px max(20px, env(safe-area-inset-bottom));
-
-  transition: transform .24s cubic-bezier(.22,1,.36,1);
-
-  max-height: 82vh; overflow-y: auto;
-
-}
-
-.sheet.open { transform: translate(-50%, 0); }
-
-.sheet-handle { width: 38px; height: 4px; border-radius: 99px; background: var(--border); margin: 0 auto 12px; }
-
-.sheet-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
-
-.sheet-title { margin: 4px 0 0; font-size: 15px; font-weight: 800; line-height: 1.3; }
-
-.sheet-close {
-
-  width: 30px; height: 30px; border-radius: 50%; border: none;
-
-  background: var(--surface-2); color: var(--ink-2); font-size: 16px; cursor: pointer; flex-shrink: 0;
-
-}
-
-.sheet-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 14px; }
-
-.metric { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; }
-
-.metric label { display: block; font-size: 10.5px; color: var(--ink-3); font-weight: 600; }
-
-.metric strong { display: block; font-size: 15px; font-weight: 800; margin-top: 2px; font-variant-numeric: tabular-nums; }
-
-.metric.hi { background: var(--cfa-forest-2); color: #fff; border-color: var(--cfa-forest-2); }
-
-.metric.hi label { color: #C2E5D3; }
-
-.metric.hi strong { color: var(--cfa-lime); }
-
-.bar-wrap { margin-top: 14px; }
-
-.bar-track { height: 10px; border-radius: 99px; overflow: hidden; display: flex; background: var(--surface-2); }
-
-.bar-seg { height: 100%; }
-
-.bar-legend { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; font-size: 11px; color: var(--ink-2); }
-
-.bar-legend span { display: inline-flex; align-items: center; gap: 4px; }
-
-.dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
-
-
-
-@media (max-width: 520px) {
-
-  .brand-title span { display: none; }
-
-  .brand-title h1 { font-size: 12.5px; }
-
-  .search-wrap { width: 130px; }
-
-}
-
-
-/* === Inline Dual-Price Comparison (Left: V3 | Right: B) === */
-.dual-prices {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 6px; width: 100%;
-}
-.dp-col {
-  background: rgba(45,74,62,0.06); border: 1px solid rgba(45,74,62,0.12);
-  border-radius: 8px; padding: 4px 7px; min-width: 0;
-}
-body.dark .dp-col {
-  background: rgba(255,255,255,0.05); border-color: rgba(110,208,0,0.18);
-}
-.dp-col.dp-right {
-  background: var(--cfa-lime-soft); border-color: rgba(110,208,0,0.45);
-}
-body.dark .dp-col.dp-right {
-  background: rgba(110,208,0,0.12); border-color: rgba(110,208,0,0.38);
-}
-.node.lvl-0 .dp-col {
-  background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.22);
-}
-.node.lvl-0 .dp-col.dp-right {
-  background: rgba(110,208,0,0.2); border-color: var(--cfa-lime);
-}
-.dp-lbl {
-  display: block; font-size: 9px; font-weight: 800; letter-spacing: 0.35px;
-  text-transform: uppercase; color: var(--ink-3); line-height: 1.1; margin-bottom: 1px;
-}
-.node.lvl-0 .dp-lbl { color: #C2E5D3; }
-.dp-val {
-  display: block; font-size: 12px; font-weight: 800; color: var(--cfa-forest);
-  font-variant-numeric: tabular-nums; white-space: nowrap;
-}
-body.dark .dp-val { color: #ECF5F1; }
-.dp-col.dp-right .dp-val { color: #1E5631; }
-body.dark .dp-col.dp-right .dp-val { color: var(--cfa-lime); }
-.node.lvl-0 .dp-val { color: #FFFFFF; font-size: 13px; }
-.node.lvl-0 .dp-col.dp-right .dp-val { color: var(--cfa-lime); }
-.dp-diff {
-  display: inline-block; margin-left: 4px; padding: 1px 6px; border-radius: 99px;
-  font-size: 9.5px; font-weight: 800; background: #DCFCE7; color: #166534;
-  font-variant-numeric: tabular-nums;
-}
-.dp-diff.up { background: #FEE2E2; color: #991B1B; }
-.node.lvl-0 .dp-diff { background: var(--cfa-lime); color: var(--cfa-forest-2); }
-.node.has-diff { border-color: #16A34A; box-shadow: 0 0 0 2px rgba(22,163,74,0.16), var(--shadow); }
-.legend-pill {
-  height: 28px; padding: 0 10px; border-radius: 99px;
-  background: rgba(110,208,0,0.18); border: 1px solid rgba(110,208,0,0.5);
-  color: #EBF9DC; font-size: 10.5px; font-weight: 700;
-  display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0;
-}
-@media (max-width: 640px) {
-  .legend-pill { display: none; }
-}
-
+:root{--forest:#00382C;--teal:#00A896;--gold:#C3912D;--bg:#F4F6F8;--card:#FFFFFF;--text:#111827;--muted:#6B7280;--border:#E5E7EB;--green:#15803D;--red:#B91C1C;--blue:#1D4ED8;}
+*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;}
+body{background:var(--bg);color:var(--text);padding:18px;line-height:1.45;}
+.wrap{max-width:1300px;margin:0 auto;}
+header{background:var(--forest);color:#fff;padding:22px 26px;border-radius:14px;border-bottom:4px solid var(--gold);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;}
+header h1{font-size:1.38rem;font-weight:800;letter-spacing:-.01em;}
+header p{font-size:.86rem;color:#D1FAE5;margin-top:3px;}
+.hdr-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+.lang-btn{background:var(--gold);color:#fff;border:none;font-weight:700;padding:9px 16px;border-radius:999px;cursor:pointer;font-size:.85rem;box-shadow:0 2px 6px rgba(0,0,0,.18);transition:transform .12s,opacity .12s;}
+.lang-btn:hover{opacity:.92;transform:translateY(-1px);}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0;}
+.hub-card{background:var(--card);border:2px solid var(--border);border-radius:12px;padding:18px 20px;cursor:pointer;transition:all .16s ease;text-align:left;width:100%;}
+.hub-card:hover{border-color:var(--teal);transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,56,44,.08);}
+.hub-card.active{border-color:var(--forest);background:#F0FDF9;box-shadow:0 4px 14px rgba(0,56,44,.10);}
+.hub-card .tag{display:inline-block;font-size:.72rem;font-weight:700;padding:3px 9px;border-radius:999px;background:#E6F4F1;color:var(--forest);margin-bottom:8px;}
+.hub-card.active .tag{background:var(--forest);color:#fff;}
+.hub-card h2{font-size:1.05rem;color:var(--forest);margin-bottom:4px;}
+.hub-card .price{font-size:1.38rem;font-weight:800;color:var(--text);margin:4px 0;}
+.hub-card .desc{font-size:.82rem;color:var(--muted);}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:14px 0 18px;}
+.kpi{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px;}
+.kpi .lbl{font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;font-weight:700;}
+.kpi .val{font-size:1.35rem;font-weight:800;color:var(--forest);margin-top:3px;}
+.kpi .sub{font-size:.77rem;color:var(--muted);margin-top:2px;}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:16px;}
+.pay-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px;margin-top:10px;}
+.pay-box{background:#F8FAFC;border:1px solid var(--border);border-left:4px solid var(--teal);border-radius:8px;padding:10px 12px;}
+.pay-box .pct{font-size:.74rem;color:var(--muted);font-weight:700;}
+.pay-box .amt{font-size:1.08rem;font-weight:800;color:var(--forest);margin-top:2px;}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;}
+input[type=text],select{padding:9px 12px;border:1px solid var(--border);border-radius:8px;font-size:.89rem;background:#fff;color:var(--text);}
+input[type=text]{flex:1;min-width:220px;}
+.btn{padding:9px 14px;border:1px solid var(--border);border-radius:8px;background:#fff;cursor:pointer;font-size:.84rem;font-weight:600;color:var(--forest);}
+.btn.active,.btn:hover{background:var(--forest);color:#fff;border-color:var(--forest);}
+table{width:100%;border-collapse:collapse;font-size:.85rem;}
+th{background:#F1F5F9;color:var(--forest);text-align:left;padding:9px 10px;border-bottom:2px solid var(--gold);position:sticky;top:0;}
+td{padding:8px 10px;border-bottom:1px solid var(--border);vertical-align:middle;}
+tr:hover td{background:#F8FAFC;}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.code{font-family:monospace;font-size:.78rem;color:var(--blue);font-weight:700;white-space:nowrap;}
+.blk-tag{font-size:.71rem;padding:2px 7px;border-radius:999px;background:#E6F4F1;color:var(--forest);font-weight:600;white-space:nowrap;}
+.pos{color:var(--green);font-weight:700;}.neg{color:var(--red);font-weight:700;}
+.sumline{text-align:right;font-weight:800;margin-top:10px;color:var(--forest);font-size:.92rem;}
+footer{text-align:center;font-size:.78rem;color:var(--muted);margin:14px 0 6px;}
+@media(max-width:700px){body{padding:10px;}header{padding:16px;}th,td{padding:6px;font-size:.77rem;}}
+@media print{.hub-grid,.controls,.lang-btn{display:none!important;}}
 </style>
-
 </head>
-
 <body>
-
-
-
-<header class="topbar">
-
-  <div class="brand">
-
-    <div class="brand-logo"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJkAAABICAYAAADlPlcwAABB2UlEQVR42u19eZwU1dX2c+6tqu7ZVxiWYRQBgWFYFGTYZNgUENwdVHDXqHGJGo2f+wBGQzRGTeKWSNwDOkKMGxhAGMCwCIiyb4LsDMwwe3dX3XvP90dXD+04IGjyvu/3ft7fr349011161bVU+eec+45zyH8+EYoLhYoLTUAOPoFcHpxcdruhvLTamprMrXW3Vxt8okpWZJIBBGBOAzoepuwSVjWupSE4N6+bcSqj/76r9rGjgCB4mJCaanGT+3/2Ub/ro4EASlDCnvXuuE+MDgPzKcwTCcmSFAc/BjRf4gA4uj/RCBAE4lNji23BWw5My89ecm60vmbTGycJSBMgvnpkf3/BTICwPPnz7fGPnLvpSHPu5LJDGNBNpgBZsAYQERBBJD/iSNAi8krADAMCAEI4Qs6rrEEfZCVlPTawX8umaO0iUq27xz4U/t/FWSx74/1MKmopER+Nvf9VxXzBBgTBRX5oCJAsGEAmwxzFQADErsA7AeYCJwDRmsICpBBFgQ6Go6dnEEQYClAABzH/qRlZsaTe2bOm6eZgWJIlIJRVCQwpMxgkj/OEhDWF1P81P0faiIO8PH3kAH8NLWfkCQrgTjKFEUAOO38ovSa/Yd2M4skgEFEEMw7HNteYtv0UXqCs6NNl3arlj5dGjrWAM697ryULXW1p+09WN3Z8/SYiFIDmSgbzACgWVqSCDohIfhKfpu8h1e8Vrqfjw8I3yf1CIA8gfsVA5USQkAIceQHZmj9E75OBGTSEkIrY+A/hOYkQ/TYwvyHyOBXErQ4MTnx1TPy286b/9x7FeZo5yspiR43adJ3AEAABBH6Xj76pLW79oyrd72rWVA3YgJA2liWFMD2xKBzD1VXr/UCTmHE9YYy88lRQSnXZaWlLu7YPnvxspc+2sMAUFwsj2U4EBGkPH6caa3BzJ0A9PDvS7xEOwhgYewl/Ale3wUZAeDWY3sn7j+s3k9KcOSpGcn3rC6dv9IAsSmq2YcV7NahXWTdtl0cL0WKQUAxjnPqilqoKAVKwQAMAegwqm/qwQhfWh+O3G0InUmzZikkMzOxqWUpUgEGs4leCAmAJATMnmCC/UZB107PLPvD9APNTP8xELQEcHYz097RmgTgAbikT58+F3bt2hVaa0gpcejQIcyaNWsFgDN84P1kpDQDMgHAZI8Z3Olwdc0GTSQF64aUYPAPl3Tv/uTUp6dWAhAoKQEmTTJNwYkjUuPH60MlEFgPQik0Abj8vp9n/P2zf90ZcfX/AZEFQDIAZhM1a+MnM2YNQZKEgBC0LSUlcVLt7KVvaMPx078kIs3MQ9u2bfvpqFGjYIwB0dFxZoyBZVlYsmQJ1q1bt/fll1/Ouf766xsF3KZNm2SXLl0WEtEwZv4JZHHNavwr6o9CQ21NfyYWwlOKpEiscd37Xl+16rx25w2+f98Hi95XkyY1nUK5ccr4d/mzjuiBxPn59t+mvHA4eVCvt5nolwAcYjZgJtsS30Cbrz3tHQDIsm0n1wj014ZByriaqEN1Teh1Z3DvUcN6d7lrzqQ3y32gQQgBrbV3+umnq5dffjk27X3vS3nPPfeYdevWeQ0NDVIpBdd1EQwGUVlZKY/SR7yRYIiIfRCKoxgKMT2R415g+s69/q4KQ/5v5J/HMHP8d/oYL/+JjvGEraRoKy+PvsZStARR9KVmZqmV1kbn766q+Yc9/IxXu9xwwakUG3BxcUyZ+c9Zc+vXe61GDWoRAr/LRMlgZmaQkNKc1rF9CS9bNxwrNo/Hik3jsHz9gC4dTx6ZGHSWsoRDbAClvIhS4+d/vn5eh3PP7ugDOHbdFIlELK21FYlELKVU/Cbjt0gkIpVSIhQKCQAkhIBlWZBSQgjRnF5HvsQ0lmUpKaWO3lFGk+/QBJxMREpKqaWUjZ8AdOw4IURTwEgALKXUlmUpH2Bo8h0fxcg5njHSj3F3Hbm4lmVMALTmtuz3KaBJ1bM0YWMkKw67kau3bPlmSeqYAfe+Mv+VoC+5BPjf59T9ViuGIIArGxoe0aCu0Fpz9FxGGxartu18LnFor6d+/pufZwCAp7W17vUP/7n8T28UZaem3S8tUc2ATZ6OKGMKvqkuLy26+vz0qDuFvqX4W5bVdKPmNv9B0XGoISyl1MzcSSn1K631ewBWEtFXzLxAKfWs1nqkiPoFDQDbP/Y0Zp6mtX5Laz1Na/03rfU0InqBmU9SSt1tjHkfwDIAV0ZtJdJFRUWW1vpCpdRLzLyAiL4E8LnW+m2l1E3MnO2DMx7QQgihmbmdP8aZAD4nojXMXKaUekFrPVoIwSegtx5VJ/PlFotA0emfezCn82EyBSPLRV73Giz4S2s0VAUgU6OKtyEJR4rlrTOzJu6eMXeWBh/TMPjBetkkmKyxw8+orKxYzFpbYBZSUPQk/utGjoVE2/qyY9sWd619/eP5+oinzpxxU3H+2k3bX2wIR84UgMu2dIK2+H3401V3C8uCVurMkSNHLpw9e7bRWgspJbTWOOecc7B7924thICJWthgZgghuLy8XB88eHDfs88+e/IvfvELRCIRBAIBvXz5cllYWFhGREOYmUaNGuXMnj37161bt7718ssvTxg2bBhOOukkWJaFiooKrFq1CqWlpVi0aNEiAHcS0SpjDBHReQMGDHjvnnvugdYaQgi4rotrr70WWuvDN954Y8aFF16IGTNm4IUXXpho2/Ykz/OGAXhq1KhRvS6++GJ0794daWlpiEQi2LZtG2bNmoXp06cfqKurmyylfF5rLXyEGWPMLzIzMydfeeWVaWeddRby8vJg2zYOHz6M1atX44033sCSJUs+btWq1TX79+8/+GMsZwKAk4qLWolBPQ+IwT0ZBT31OX9N44fLwTd9JrnnnTmMnl0Zvboba1CBpsE9mQb34pSR/V8uuveGXIpJxpLj0m2OZzzipZdesu1BvRdiQC+mvgVaFBa4Hc4fcmn6kN5/FQN7MPp3Z+rXI4yBvVgOPl21GHPmUyXPlqQCADp2DADAFU/enWQP6llGA3sy9e+uxMDudS3O7ddRRiVZ0ciRI5mZtVKKmdl4nsdt27YNAegNIBdAnv+ZC+AUACcDePaZZ55hZlbhcJiZWS1btowBlDEznXXWWUkA5l1//fV88OBBZmaPmRUza39Tse+mTZvG6enp9QBGOo4DAOdNmDDBY+awv4/HzF737t31Z599Fusr/Jvf/EYB+JllWUUtW7bUH374Icft/51zbdq0iQcPHswAfhfn47utb9++/PXXX8ePUTUZo/foo48ygJX5+fnJcTreiU5LUd0qe3ThaDH4NEP9e2infwHfUObwHV+B7/gKfN/X4Mv/HuTcS/IY+QVMZxRoeWaBweCebBX12tHivMFXyZhz8oiu9oOlGAFIHlr4MxpwGlNhgUv9e3DSsD5/BgBbCrS7YMjV1qAeezCgB1O/7h4N6Kkx5HROGF64utO4kSPkEXWAOl06oiv1L6ilfj00+ndnZ3DPe6MLqhjSHMjy8vJCADoDSAWQ4X+mFRUVBW3bBoBHfZB5TUC2yLIsAHjrzjvvZGaOxPqMRCLMzIaZted57Lou++f0li5dyklJSTW9evVqAWDEJZdc0ghgpRQfOnSIN2/ezMxs6urq2PM8PXHiRCaiv2RkZOxdvXo1M7PX5Dwq/lz+327fvn0ZwLicnJykzMzM0L59+zQza/+4WNPMbCKRCHuex8wcuf766xnAr33d0zpxnay0lAlAKGKGQoDYFZzZJoL0HBdsAO0BdYcJbbuFcdmvd2Lkz3chKTEidCWRVFprrU86dLj6NWfoadNOG3/RSSgt1SiG/BHTJOeff367UMSdBKMNMSwJ3hPcs/1uANLTxt713oLXWiY6/ZJt+29kkcWsBbkqEopEen69v3x2ysj+vy95tiQZAG95e+6GFNt5DxTV8YynC0nQUSV6bm5uMDc3d1VeXt7e3NzcXe3atduZlpa2p6ys7CHXdQUA5yijrwLQ97TTThv/9NNPK621Y4why7LgOI45fPgw7d69W1iWZWzbjk2FVmFhoff444+nrF69ejKAcMyVEjMssrKy0KlTJxhjKCkpyViWxUlJSYaZr3/88cdb9+zZk13XtaSUcBwHa9eupWnTpsmFCxcKy7Jg2zY8zxOWZclXX33VJCYmPnTgwIEJF198cbBVq1bsuq5wHAfl5eV46KGHcOutt4rFixeT4zjwXxr5+OOP66SkpGtat26dQETqRKRZbGrjT0tKLFep/kQMuITcrnWwEwHDFF23loxwHeCGgdPOrcbVT25Dr7PLoeuM5BAbycqEXHXZmj1fl+VeNGIkRfWzExet60EC4G2VeycaQa3JsAERjDZJ1LbdpVZUJfMwqmNg7z9X7Ios+mJCbmbmFY5j7YLgACmljKeoKhS+a8o/PvzslHEjzhEA6upq5wEAGyYmyiXbAgD1HZ+OZWHevHnYvHlz4saNG5PWr1+ftHnz5tQHH3wwCUAgISHhWP4vo5S67b777uOYHhdrjzzyiOjcuXNl165dd5x11lli165dUdNOShhjrJtuuok7dOhQDKCHP5WJ+CWrWFu3bp1YtWqV3Lhxo0hNTaVrr72WjTHkGxD8zDPPoEePHtvHjx//SlFR0bLx48dDKcVSSiilRNeuXcWYMWO6Aripc+fObIwRvt7JM2fOxGOPPfbN888//8dhw4ZVrlu3DtXV1Xzo0CFp27bs1KlT2927d3f2X4ITAFl0auMrv/pXF6P5DFYGEEbkda+D1t8OniD/susqCE6Sweg7DmDcgzuQld0gVJUQ0iittTlpz4HyD9NHFk6yhYxpzXSc1qREKXTK8EEjXK2vIaUMCNI3qtMPR/gv1uAeM9uPPuNUzN4aASA8Y6xd7y94q7iwz4DEgD0VAhbDCPJUJBJWBd/sr/go9ZwzHwo4ielsDMAMYgT9G9WsAhsIBJCQkMAJCQkcDAY5GAwqy7KO5S/yfT5olZGR0X/YsGEEQPrGgp4+fToeffTRzw4ePFiQl5fXee7cufdfd911ICJDRDDGUCAQoBEjRmQBODPObdBoeKxevRq9e/dGz549N/Tu3fuzqVOnbhk1ahQCgUCjo7i8vBwPP/wwhBBOUlJS12AwmDZt2jResWIF+X5BMDPOPvtsC0C3AwcOQAhBRARmpnHjxqGkpOSkwsLCCUSUWFBQgOzsbDr11FMrOnfuvGn9+vXlADL9MZ2YJCMANdW1A41AgD0yiZketerYADccjYgw8dE5iEo15UbBdnLvBkz47XYUDD0IXUWSlDHERlaFwo8knl34R2YGiPg4gEYoBZ933XUp9eHQEwwWMMwAiAUJZob2lBdW4sJvat1/5Zw/6Hbbtg0Axfn5zltPvLw7NG/VDe2zsy5PcALfMHEAWintKlNVU/eoS5jsrwYAzPtY6aPqFj5gDADjn8MkJSUdyxcYA1mbvLy8nKysrPjv8M4778BxnCm2be/bsGGDK6WcsmDBgh07d+4UvoUHAFxQUAAAXYhIN+nc3HXXXVi9evUNSqlutm0PEkI826VLl2gAgS/pUlJSaMWKFVi/fn3blStX9vvyyy+7bN68mTp37gylVGwRn3NzcwFg67vvvhuuqanhQCDAWmtkZmZi4sSJWLp0aeb69euDf/7zn3n48OHm8OHDoYMHDz7sum4ugM9iqxzH7/EvLWUAiHiRkSQBU0vcuqABSZkaDdVH7FVBgBUAjNsYZwgQo6EakA5jzF37kds1hLlT2wotBIOVrq6rvy3tnIEp87dvv3koURjMhKhTsDnjQ1Bpqf706/V3aaLTSGkPlrRbZCTfJz1XH6wLPe4Z2KS0a4TIKj8c+kPS0DNGpqiGeys/Xb0egDRFRbT9/bLpFzxwZ9nsJYsej7juNcYA5CmjgRQAGkQgwhc+yKi5BfBf/epXKC8vl7G3XwghN2zYAAAJ3xNpkZCYmGj7kiFmwYmqqiq4rnuImSURSa21ArC3oqLi5Ly8vMb7kZycDABJvqcezAwpJYfDYbFly5bajh07lkopWWstiCjL379xOSwhIQGdO3eOqQExp7MVrwoAMNnZ2RLA6u3btz9/7rnnPjd16lR07NgxfnEOHTp0oA4dOtDPfvYzLF68OHf8+PHTdu3aNUYI8YkxRp4YyAAz7Mors8q2fdWbBAAlKK+gDkICbAgkGMKKTpU15QIZrQ20jhoD4Oj3xgPqDxNOG1uNhGwPH/0+l1TElnA8XVNbf/WFt14RZOYr4xRG/q6yX6pzzhnR9WBV5d1kjGaQleA4K+Z9+OLTPajA7X3l2M/W797/RH3EHQStAc94dVqNsSQNyj73zInVH//rGa+sDJyf7/z98Wf2CdC1OWMH/6Oy6vBvXDadwWRAJIjhZSUGZh48SigPM9Prr7/uVlRU3AqgMrZM4z+wrb7UONoNDjU0NNjMHCSiGEBNZmamdBynleM4WgihiQhElJudnf0toNfW1gJALTV5EZVS0FpHtm7dajEz+dK1tra29lu63759+/Daa69BCGH5bkQwMyKRCPxpGbZt88aNGwEgEcCbCxcuzOnatesvx44dm3jBBRfQgAEDqFOnTo3rtVprGjRokH733XfloEGDXhwwYEDXsrKyyIn4yywA+OrA1s4skMeKIYJatO1aDy8SlVTRiGnCnD+2xNZP09FpWDXG3r0fRkeDWZkB+AKq5gAh/4wGbL19F9a82AqyJlmaoFZV1fWXpp/dv9IS4hb1sBGY1DQgsgSCJuNQVdVjhiiVtFbCksjITL63gApc5Oc7n7/x4RLmtcPbjL35noNV1Q8ogyTSxtUs0iqr659OGHrG2T1yc/7Pqlf/sYYBYYq7WvtKy97retEId+O+8o/ARkEI27HkP/bNXbHCsiSgdbNKfFZWlho2bNj0f/zjH3UxncgY06gfNXNz2Zc+e3fu3BmuqKhIzc7Ojn1Hl112Gc+YMeN+AKt84N43ZsyYvHbt2hljjPAlHq1ZswYANjJzz6OtIggh2HcjbN2wYQPFT8tCCL7//vsB4A0AawD0AXBpRkYGG2PIl3qWD+YxrVu33uM4TlUoFLLnzJkj3nvvPU5MTPymZ8+eaRdffHH6rbfeikAgAKWU7Nu3r+nbt+/JZWVl3aWUn2utj1uaCQLgGj0AkmA80mktXWS2DUdBxtEpsm6fjY1lmVBpAhvmZGPz4hQEkwCtCdIGEtIZ0gJIMLwqoGsnBTlhP6zsOoiwtEgpVd0Q/nnK8MKJNAkGxXEO2+JiiUmTTMrQgZdo8IWkPI8tYTmSXts789P5KC6WWL/eRXGxJCpwD3y0+PEzOnc7MyUxYQ4scthowFNeg+uO/vKb3Z+1Or/oTmYGSte7Hz/7bGDXoeq7oi8CC8Fc2zY5ZTIRGMdQ/LXWVFpamnH//fdbSilbKSWNMdYxXBfsS5P9hw8fXjJ//nz21xphjBGXXHIJTZ48uW+rVq3Wpaenbzn//PMfnDp1KphZxFYSQqEQz5kz5yCARf4D5GPFtAFYtnDhwvq6ujohhGClFHJycvDXv/6V0tLS+gDolpycfNprr72GyspKVFRUoKKiAocPH8bgwYMBwFm4cGHy2rVrczdv3hyorKw0kydPpoaGhs1Llix55Z577qldv349ExHHdEZ/as85VrRKsyAzJSWiwfUKIQC4hBbtwgimMFgRJAEqDGS08dCqYz1IMyjVYOWsTHgRQDiMqkqB9XOToBQhkACEDdBWamRnavDFu2BlhCAiQgqtdFVDwyNtRg04B6XQvlVLKC3lnuefn14Xavg1opq+tKUo79sl52EGCPlRndFfJyVTDLnkr9O/qJm7bHROSurdthS1BmzDU66OqJQD1XVPp48e+MkFt1/V4Ya5751fb9QIGK0hhLQlnt4+a+Ea9IYN/l5Jrx999FHlv606Ts85pvFiWdbzU6ZMoXhdCQAefvhhs2nTpuSNGze2eu+990xOTk4jYIQQ6k9/+hPt2LFjOoC1/kM96rmY2ZJSlpeXl8948cUXSQihjTFgZrr22muxatWq/NmzZ1/zxRdfnHrVVVdFo1mi+p1esmQJL1y4cKk/VXJycrKXlJQEx3HEAw88gBdffPGsG2+88a6XXnoppaCggJiZYrrljh07CMA+Zj7BJKNXX3W01t3ABlBELdqHoi+5n1BkFGAnMHoMPwxuMBBJBns2JmPXhgSIIPDBlLb46NH2mPFoHtyIACRgOwbtbMAENayLdkE6isgDwTAdaIi80K94TFuUlhoUFUkCzObDB+42QnQmrRVJKXKyUycufHn2bhQXNw3/ZpRCo6REEJE+MGvx74d07zEgPTHxnxBwmA3gel51Q3jEh6u/Wnag8vAfWGsDIYRg/rJdSsJTDBBWHpESsbBppVTjdjwtNnUqpWK6CwCkA1i6atWqt+666y5LSunGpIzruiI1NZVzcnLY8zzheR6YGY7jeAsWLLAfeeSRyrPPPnsigARmhjHmWGNipRRlZGQ8PHHixOply5ZZjuMoYwxc18Upp5zCI0eO1B07dmTP8+B5HizLMlVVVXzttdeS1vq+YDD40EMPPYS9e/dKy7K053kAgJtuusm89NJLfOONN8KyLCilYFmWWrRoES1fvnxTcXHxGq01nUi8nMjs2fUUJspiwwCBstqFYfhI9pqUQLgW6DK4DultwuBI1O21Zn4G9m92UPlNEihPY9/XyagutyBsQBugVZoChQREyxDEqP0QHgnSWitj8tZUHHpcEjHKykybUcN6RLT6JbSnmYQdtOWSnX8f/zIDsVzOZuLNJhkAxMXFcs6Lb649PHfpqFZpqXfYUh42gE2up5XmLM2cQ8YYEkRSyve3zl5eg6Ki+KmIA4GAklKqQCCgLMtSwWBQCSG+D2kmJSVFAVBJSUlKCKGysrIUAOV5Ho0dO/bGZ555Zs4NN9zgHDx4kCzLUo7j6Di3iLZtWwkhzNSpU+2xY8dWhsPhCxYsWFAJIBgIBJQQQvn+OZWent50TIaIqKqqamd9fX3x6NGjQ6WlpZaUUjuOEy9xjW3byrZttXLlSlFUVGRt2rTpXiFEmeu63+zbt+/nw4cPF0uXLpW2bSs/pCgWq6aFEMq2bfXZZ59Zl19+OQO4fcaMGW5cnNnxWZfVlQcuYylasqc0HJbJ2R6Mjir9MfNBeYSUTEbPYTUoeysJlG6wfU0KQAZIIrASSMr2kJKlYFTUXkgLMiyHgDoB0bUKvCMJ/EWGYOmZUISvOmXs0De3f/DpnPKa6imGOJGMUWRJLzcj6V6im7y4KNujJ3WUlsakGhPwhy4Xj5y3t7Lit7XhyDkAm0bLjRmBYDDJBYhQFu9Ft7/55htr+vTpMMbEAhlRXV2dAkA0Ny343yUtWrTISk5OtjzPg23b1rZt2wAgTQjBzBx66aWXxtx0002TP/7441vHjRuXMnTo0MYIhwMHDmDFihUoLS3FypUrPwZwNxFtjEQiRERy27Zt1vTp061YaHc4HEZ9fX12E5eL8V0icw4fPlw0bty4Z4YMGTLg4osvRs+ePZGRkYFQKIQtW7bgww8/RGlp6ddKqQeEEG/7LggIIV7auHFj+cCBA3974YUXdho7diy6dOmClJQUNDQ0YPPmzfjwww/xzjvvbDfG3E5Ec/xgRn1i0Q59u5QgEJgIV2vLInnVUxuRkulBhwHhW49sAGkDbp3Eq3efjLAOADaBDUCSwTUSeT1rcOkj3yBUA0gCQpowfY2A0gyyCNp1YN44CbrBMjogRVDKuWkJwZfLaxqmwxjNlpTpCfLlmnkrfma+J/mj2Zaf72D9erfzecOGbjl06FPDYAIIxigWZCUGAn8KLVhxOx+JOjUATgVwXzNRqK7/fVUTUz0WVn0RgHN9PS0WJSwBbATw29h+fujQyQDOB9APQDt/v4MAvgLwkRBiCTODmW0/f6AHgDubSVKp88fU0GRMkohiRsZIAKMBFCDqFwwD2AZgDoAPhBB1TXxc0tfnEgFcAGA4gE4AEvxjvwbwKYCZRFT7Q8PKrVieIxuCE2BYQYNGS518FwUBXoSQ1kojf2ANVn7UAjKLoaOOTbAitO0cgrCjvjUjGBYxHMvANYBUEiIlAhRWwXzSUghbI6J5xEGvfigYhglkEw4M7tKm5P15ccr+ibws69erp556KuHh96f/1oAQfQUg2U8CJSmDcU8mdoWbieg6KSXi/UpNHK7xY4kdN1MIMVMIcbTjDADynaY7pJTPMvOzsd9joTa+WyQWder5x351gmPSvpVqpJSfENEnMXcLETWm7fnfNXU7aGOMJKIGIcTfAPzNNyC+cywzyx8ahi0QW4YygLAYZPG3AEb+2qUQDDcM9DirClbQA2ufZUADEIyWHUKNa53wJSAh6mczgoCwgOhWCdnCBTwBAjMYEmyYpBCtMgIl7z/3/t5mlP3jCVUSAMxvP3n/ipBWZ5Axho0RrP1kYzBICKcZw5uY2VJKWVrrxs/jCGURxpjmjpNNE32ZWfi/x3IAyBgjlVKW/9C5iXQ42piOFdVifEs11q/w+xFaa0trbfk+u+ZAopmZ4vaLHUtaa/k9x55g+HWjzgHErzIyH6GxiDQQWpzioWOfWpja6BomK4KdrNDipBA819flCFAMKBMDKYO1BAU9yF4VIMVgAjEbzYJkckCW7Zx47V9xLGX/WNdQWmqKb7+9xeFQ/UPQhlkZTk0IUpfclgxPgQQBRmtuPllXHWXD9zzU5o7Rx9hXx+VC6GPszyfQ93cAE+dq4Sbj5O9JWlZNjo0fJ//YRBKOSS6jOapn4QiVRax7NtEJSCmg1+gqCNLRncKEVqeEkNFKQUWOADLsAa4REETREQsLpCTMKfVA0ETTJYnJksI9tVXavdTnJg8lJTjhCyopgQB43sYv/o9nTB5po0gImZudOZHBUyGlBANKeaGfsm3/e5qAUjYTATKqdxlXQIimIQZAYjojKZMRCRFyuoaR17MOupZAAYOaAzZClRKWdWQxvd4lKEOIrsKJqMh0DMz6ZHBYAmQMpBAJkv/6xbRPl8c8/ycIMIFJk0z3y87tVl3fcBN5SjFg2ba1bV3pS7/dU1GbACFiiV4RAEDRfyjp5ad2dJAFpHWA2ChIkNcgEK62YNkx1TUq60gCy/+egpUfpsBIhp0JFIyuAlxABBjVu4PYuDAVCclRiScJqApH1zYJBIKACLrQ+wMwy7PAjjHMJBwhdvfLSywxvuf/hEc/aRIkEbbuP/hrzZzs63fUqmWLEkHtwxHXLfSVQ3jK9dhH2U/tvxhkLbLS/wZl9pEFAZe4rtyGkL7NaQjBZGDl++ko+2MuPn0+F+/e1x7r5qWg/Vn1aNW9FrpeAMnA6nmZ8OoJ0mJoA+ytE/5cLCGIwUJBL8qGcS1AMEhKOrllysS5by4pjynuPyAvweSeP2J0g+ueR0opJrIDlrXom5mfTBt+3XltDJAZs0KYeTMAoGXLn2bN/2qQ7f5ye4TZVEeXkogrdgQhKT4xD6g9YAMO4LQ2OLgvCbMmnYQ5T7ZCTveGqFWaaHBoRyK+XpGIpGTgcEjgQB3BFlEpRgke9OZkmC1pQIIxTFKkJNiLNs2Y/Br/MGWfUFrKJSUlwf2Hqh5jYwTYwLKEl5Pb4mEiMl9s39uHSWRElU0TthOCC2L5DD899v9ikIkDB+odi5YzAFjMezcngFXUZSEFw60D+hUfRtuCGrgHCJSgIVsyNv4zG1/Oagkkc1QGWQKr5mTCIWBnjUCDRxAkQJJhIoBZ1BJGUNR5JeCdlJV0L9FQheLiE8/jKy4WBJjnly28NmL0aaSVByktAO9+M/2TMgZTyDMFBo2xFuVW+HDtcXCu/dT+EyBjAI6Un7M2QJBp3/YE1B0SsJzoE9IekJShcNnkPSiasB+2cqGrGDLNgIQAfKuTEg12rk/FlrUBbA8BkkSUyC7Bg16RAb0/EewYA2mJ5KB8ee07ZUvxQzz7USlmzr/1yqzDtbUP+DFhggRqEgL2JGYmArGnzTm+FcIgWly/5OtyPyf0J5D9d4AsJzVrkdCsyDEiVOHwji+TEPAzlUgCKgJ4GhgwoQrXTPkGnftUQh8y4DCO6G+CwUpi7gdpqFIKliAgoKEP2dDLs2ACbBgkgpbYd8Pokyd+K4znxKUYf7J20/2KTS6x0bAsmZKc+Me6+Ss2AYAzuLCThsgnE13qtxzrUwDA+uKfLMv/FhcGQL84uWCrJLECRAyLzKq5aVAasKwjehkYqK0gpLRWuOiB/bjwnp3IyqqHOURRA44BBA0qv0qDt98COQpGaujFWTD1DiANk5SUm5X069//6u/lP8izX1IiUFqqW4we3D3iebdARVdGbSl2nD2g2+85umzKyQF7LAvK8N2RlS3atPwnAPwgUP/UfnSTKIb85JXlXqB9mxxPm+FkMdfut0RdbhXy2xvoSNw8JQDtAq4LtOrsoVtRNYRQ2L8hAdoToIABNVgAGKKgFnpzEtSCHJggDAspk4P2sn1Pjrp94vNljPXrT/yBl5WRJMGc2+ZFV6nuxEaTkDItNfGelVP/8S8AoqTk6sD8zfueV0q3JAGyLDGndtZnLzFAKPsv4ZFtuv1/z7ookF/CDKBleuIMYbiBBYRUDn81Pw0L9wFJFn0riJREVFerrwKYGGdeU4krHv8aLVrVAyECggy9KQ2RAwnQy7JhIJiJybYE9z4l+z4qmOT+QGVfAjAnXzJmVMiNXEhaKwiynYC15DcXXvU6ioosAPq3CzZe4BruDqONH2X9pjmyvvljAXOsPgwRaSFE4+antpn/4SSI1lG2fzvTopBEJji459R6T10Hl7RjRSRfvx0DOxr0y9Jo0N9mYIs15RFSWjC2fR7EjMkng1IIrAGR44HLHRhAkxAyMzHwTOW8lXdxUZGFsjL1A8ZJa9e+Y/W57anPwhG3j9BKCduiDh3zRmx67R8LfJBZUjf8S2vVSxgNNmYDm4ozsHJfwwlIFCIijkU/oPl4sqaANAAeBjDQX++TcZ8fA/hD3Hf/w9wL3yZYjkX74t/OtFgC6EmMrjlpT6/aeegy41CCVx3k4KJsWpJZDi8sMaCthmt8uv1YCBADls2oqyDkFoTRunM99m5NhUhimANBsGAQsxBECDiB8HO/+XnGLfe/cDjugYtmwmiOmpM57O7nrw17qg8Z7bEUtmNb07a8/v4C9O5to6zMyxh55g1V9Xwaaa0ghUXET/Pn+xpOwIqNUWg9y8y9fFCIuLHuRZQTLP4pkB+2M+CJJ54YWVhYCNd14TgO/vnPf+Kxxx4r9+PK6H+YLm4A9DLGXO5nF8c/k2oATyIafvSjp3uKz0qTk2GSi05/oTqibibDWtQbmThhJ9yODeggCUUnKyRagKvjDmRAG0IwjbFuXjJmP5sHkUmNi+vkx9qwZVFOSvKXxfldLvzTUy/vRFERNZFoR6sdQABw5X23Zk5fvPwLT3m5wmgjHKuhY/tWfTa+MWsrAO474cK2q77Z+blSuiUxkyD68qzLz+w3+44/usfpHxM+Q+FJbdq02TFt2jTYtg0/oBBCCNxyyy1YvXr1ICHEZ3GxWVJKqbXWpQsXLrzwzDPPVP7Lq2bOnGldfPHFf7Es6+dKKSdOkvFRXqqjMRpyM9SddJSIj+/rgwA477zzjho3btyVAwYMeOWKK66AUgpSStTV1WHixIkNoVCoZUlJSWhSlL71aGMVTfo3x+aMBaAZ1Ktjy8cWr9t7gRbI0Y404Q9aiaSbdmGb1Di0wcGgdgrt0wx0LJQH0VCecB3Qvm890nNDqKpMAgViYUIEaM1ExjtQH+r51roNz0jgfC4rQ8vTup60P1yX7NiWp9fs2KyjU9G335ziYiFKS/VHq9be6zG3E2w8tqSdnp7yp81vzNoMwGZmlTys3x8UcythtAcStpT0yOw7/hg5AXI+IaU0SqmLLrroIh48eLDb5P6oa6+91r7jjjvG+yBr+iBFbW2tBMANDQ0yMTGR6+rqJADL8zwhpXRj2UuxRJFmplCOTdXx03MzUzT77IfN7XesPqSvN0YmTJgAx3FqTz/9dPXzn/9cx0X4iieffPJgQ0NDyLIscxQGcBZCmHg6Bf+aYsDTzceTTYJBcbEoe3n27rQk5wGACI4xXm0CQjNzkBA0qNeMj7bamLPdRq1LCFq+z4ABzyUEUhj5RVVAA45kPAHISEsVbIxDrtJVNXVjW54//NdJQ/u+cDBBrqbU5C+8hOBX6aP6Tyv5S0mm/05QvMvijCsv6FrdUH8LKaUZsGxpfXPl0KG/M0VFlgC8tueOuKfBUxeSp1wWwiajp7ufffERSiBOgP1R+w/+8ssvv5wAWK7rSj8QUBpj7AsuuEAEg8ELlFJJzdEnxXSbGH+szyXbEAgEjDGmk9Z6sNZ6sDHmFD/ytCnzUQtmzjXGtDXG5Bpj2jJzLqL8aPESpFXs9yb7JQDIOEofST69aIbWug8zF7qu27a6utoyxlihUMjSWlv79++36urqAkTUXmudCyAnXnpKKbXP39Faa91Paz1Caz3AGJNLRBzHg0vNSjJfb5HV81a+knRmz6H1Hq5EolGRLakWfdASwfP3Q9ZKrD9kY3uVREELF11aGKQHAaEZkQagw6AarPioBVzXAQlmaENF+d3mzl39Rfe6sNuSSJh9FRUP+sT7IJIggCtq6y/7w9/nWsx8KfXpI1G0kvHhJJJEZs2eA5M0m2QB7bGUMiM9+dFn7p5UCQAtzh40tryq6jEo14MgRwjandsu665vPsfxMlrHuFONMaZHfn5+78LCQmZm6TgOjDExeieRl5enhwwZ0mbOnDnDlVIfENGxknBj9KCna60/7tChw/AOHTo4RITt27e7mzdvXs3Mv5dSvh2Xjf1GmzZtioLBoPaTRFRVVZVVWVn5OBE96ketWkKIstzc3DzLsgwzCyJSBw8etGpra4sBnNeqVasrExMTY33ouro6WV5e/g+t9f7MzMwJHTt2zN66dSuSk5NVmzZtIISQtm1DSikCgQBOPfXUnLq6ui9d15W7d+9eDmCIz4ELrfVlAH7Wtm3bPu3bt09NTU1FXV0dduzYUb9z584vtNavCCH+aqKO8KMGPggAdMpZPVrKvt22oLCAUVigqGt3Dv6sJae+S5z2uuTkV2yWf7E5+VXB+X8nPq+M+LrlxPdsB/e8K4fRrTvLfvkK/Qo49+zB47tcNupqa+jpjMICRr/u0W1gDxYDejD1K2DqW6BoUA9uc8Hw/hTnL+g67rwRNPB0TX17eCjswUlFfVa8885TCQCQOWzgWaJ/r1rRv6cRfQs82b9HQ9bo/sMaaahOwADyyUgenzhxYiNrYXzz//feeOMNA+BtX1pJXycDgBmzZs2KZ1/kl156idu2bcsffPAB+99pZtau6/L8+fN50KBBDOAFZiY/xHnBokWL2HVdU1tby57n6SlTpjCAyZZloaSkRABwUlJSdu7cuZNd1+X6+nr2PE/feOONjGgyyKsfffRRYx+u6/Kf//xnBsCPPfYYHzhwgF3XNWPGjDFVVVWslGJjzLeuNRwOs+u6ZuXKlQxgBQC0adMmC8CHw4YN448//phramoamSOZ2dTX1/O8efP43HPPZQALMjMzc+NiLJpRHktAX8/5qrxP55POswTtgWHJKawj/8pB+MMc6AAgHI1kx4AJ2FxJmLVF4L31NuZuJCT0rIIV0L5/jeFZ6uxN02e/lpORfGcgYG+WEvUBx96dmhCY2rll5gUS2B1Vu8EHKw4/lTCk8OmUYQNeSho+4I9f79vzPBstAANpS+S2zJgybtzdoVZjhp5TEwn/ncDJZJSCFFZAYHLlrCWfRq3JE3IX6J49e9pSykvGjRsXk2wAgDlz5jRWHQEgx4wZQ5mZmSO11tm+TkLNuQUAoEuXLpg/f74ZO3asllKy67pCay1s2+YhQ4boRYsWecXFxTcT0e9s22YAZNs227atA4EAW5alfV60ptJSO47zrf2klLH9THwftm1zQkICv/rqq/zAAw/oli1bcigUohgDpGgGAlJK2Latfb0vcvXVVwf37t07a+LEiWPmzZunRo8erVNSUtjzPIpEIsLzPEpMTORhw4bp999/33vmmWeKKisr53Tp0iWrpORoJMJR/Uwue+PjDd3yO1xk29ZhMEtOZu0ub4FIaStobcMEGQKEBAcIOowG1lizi7DaRCBbuGCXAEEor6xqwQDtmbnw2fvuufm0zie1G3TDqLN71c9bccPG9xb8IznR+SdbUjDDVaz7NxjvzmovdGOtG7otorxOZLSGICsB+GTHu/PezR07YvzByspSrbwkGO2ysOzUQODpyJK1U7gY8gRDh6SUkleuXDmgsLCwU9euXY3WWgghUF9fj1/84hdm3759ICJ4nkcZGRn6nHPOSRNCnOsruvJoIBs8eDA6deokfPoC7TiO9qdeUkpJANZbb72lOnXq9Esi6g6gOpa95Ls8YhLuO5bdMfZr/I2iVR/okksuoauvvprC4bD0PI9iL01SUpJpjtfCl+o6KytLE1H1a6+9Nvn2228/o6SkxPUTTqTPLqQDgYCybTuWjCKVUvYdd9zhTpo0qcvGjRuf+fWvf22OrrOUlmoUF8uvpr63vEfXUy61besQmCVSWXsbMxB+JRdqdyKQEis9Q7AlkBgAZADgoAL7BhgrDkaLS0BOOu+mhvV/+3j1cw9MqdDMFhcVWUkOPythDrElAqwZ8BSgFEgpRcwmWroQLtXVP5sw8PSS/ZWVb2mlEwRrz0jhJDr2H2oXrvylNkag9MQLV/g3esL48eNjlJwAgGXLlmHjxo1i4cKF8RYhJkyYAGPMBF96mO8hRuFly5aJp59+2nrzzTdlXV1dY3EJpRTZto2HH36YPc/7JQBFcfUFjmPMze4X/xsRIRgMAgCCwaC2bVtlZGSo6upqfuKJJ8S8efO+RbsQCoXw3HPP4Zlnngk899xzFjMPateu3W1PPPGE0VrbsVQ5IuKPPvpITpkyxXrvvfekr/RDCAGllPPII4/o/Pz8CVrrvsdePigt1VwMuWrq3+f0uvK80Wu37pjpsWmHZFa6KkGG38wle0Al7IFVEEkKaCCwpmjIdsCAmMBsEEwIJIaiCqpprBQXrRKnMKRM7JmEr9LO7D5SJyXeoepDpwuDGiEoqU55Pcln5TBGU30w+EfWXgfWWhNYaBJ2kmM/GSpbea+OKsUnWnCViEgrpZITExPPu/DCC781Vc6YMQNEtGjGjBkDx48fL/w3XAwZMgR5eXln7ty5s70QYvvRACal5N/97nf0q1/9ahuAUgAnFRQUXD579mxu06ZNjPJJjh07ljIzM4dUVlYeOlE+1u9rsRzKmpoaTJs2TW7YsAGu62LNmjVYtGjRp5dffvmw4cOHs1KKhBBcV1dHt912Wy2AFwFEAJx1xRVXFAaDQaOUIh+4fMstt9ALL7yw2E8cHnrFFVcMee21175VUOK6666je+6555rvt75KobkY8os33l/RI6/NUAeYB5CFABPbUrtlLRCemgv3q3SwJUBJBiQBkWAAIhENfTZdBl59YXsA7APsiLSZBIMSiOpFa1aFZi+5esi+2j5r7rj/HCcQ2BmXlQdA2AzuAGNcCEgSaEhIsG5uWPCDAQYA0hhDUsqzhw8fntOmTRsd05lc18WsWbNq2rRpM37hwoXbDx06BCml8TyPgsGguuiiixwAlzSn0/gWKW/btg333nvvnqSkpAG2bd8fCATGr127dvLkyZPJLyAGZqaMjAx06dKlFYD2Ma6yfxfAAKChoYFHjBjBN99881vPPvvszS+88MINDQ0N45KSkl722RpNnJ8OLVq0qLIs695AIPAwgC1FRUUcvSwDIYRZuXIlvfDCC+vmz58/1LbtybZtD33zzTeXz58/v5FhCAANHDgQAAYcn4lfCo1iyJVvz94WefmRc7ITgk8JhgsJiRTWuirRRP7eGqHX8xBZlQUPDkwrBYpyZ3JEm/R/fbm+VTSmaxI1pwP27t3b1mBc98KvgmdM/f3fK+vrzoVhw/ABRFFuVCY4jpSr2ua1HhVe8MVLcbQDP2Tpgy3LYq31hAkTJrDPlgMAPGvWLGzfvv3Anj17ehw6dOjQ9OnT46cVuvzyywHgMs/zRFO/kL+PXrp0KTHzPyORSLnneYlvvPGGTElJeXPJkiUGgLAsK8b9hZYtWzoA0o4iyX4Q6Pwscv3ZZ5/R559/Ps9xnCssy3rJsqypzFxaX19PccR+jc3zPKGUSu3Xr58FoEvr1q3jVxHMqlWrQERzzzrrLOV5XjIzw7KsD5YuXfqtco85OTkIBoOtj3+1vRQaJRBUMM6VwD0dLxjx3jcHyx+PGH0mAgw40PpAAukPEwWtyoRI12DHHDll9OERypu5YSUlYuWkSd7zbz2fcfPTr79bWVs/FMZoEARAGgQJgiRt6pMTEv545SVjH3v+tkl1P7LUDhGR1lrnZGdnnz1q1CiKc0eI6upqFBcXd7Jt+6MY/ZIPDDCz7NOnD3fv3v00Ijrdtu0VsVIyTReapZRuHD06ua5r4tijY+R5MbpEak4aCSG053myT58+oulxxyHJeN++fZBSbolEIpKIbP83j47G39vkPjW3gO6PSfgGkbBtWzXl043phNYPKBFIGhCb35u7mFesGJ7zwK3XHK5ruMsDd0UCgKBhrnSMriCCwwIMCEFIa9MGh9d9zSiLWq6NdTGj+Zb65ifvbvnQ62/OqKyuGQQ2HpiiFe8FSaG1ClrWzOyc9Cd2v7d45fMLVvqZ4z8qqkFKKZUx5vxzzz03OS0tTWmtLR9EuOqqq+ATyDV65X0iuRhnl7700kutNWvWXCaEWBHv+PWlkTjttNOgtR66YsUKu1+/fg2//e1vEYlExvbs2VMA0EqpGKhRUVHhAqg3xmTGF8vKysqCMSY3GAxqY4weNWpU6ooVKzJTUlJOSMJprcm27UaXi/93s8CUUhrLsmqWLFkCADsOHTrUO15CFRQUQGs90HEcY1lWnU/5ObxXr17fGlNFRQVCoVDFD6mDFE1fL4GgPn28g/9c9pcHxl/UNys58WabaSUxEYIkEYyrAU5Ai7TknoPGDMp49vbbbX9lgVFUZKG0VF/72O0tps3517uV1TWDoI0HJhuSpADXOIS3WmelDHI/W3PpzvcWrzRHqrT92Dgt45OQjPetSopXlPHt+pKN+ko8q3VxcTFs277El3JuvJ/JGCN69Ohhbr311lP79OkzVyl1TTgcnpyTkzPlkUceYX9BHkTEtbW12LJlyz4AqysrK2NrkwAgR48ezdnZ2ZdHIpHbPc87a/bs2VMvu+yy1OTkZKO1phOl1mx6D5pIRHIcB/X19alKqftc1/0FgJzly5fHAghgjJEDBw40o0ePLvQ87w2l1HjXdd8YOnToiFGjRrFP4AIAZsWKFY3O3B8bxSHjZL/VdtSAcxIG9nhT9uu2A/0LmPoXGPTvxnJAQbkzsPvXCYN6/CtpYPdJr7zydDoAjLp3Qm76Wf0+R2EB44xuEZyRz9Sny66Uwb3uzi8eli++G0j4bwqjEgDQqX379m4kEjHM3Oj59jyPGxoaOBQKNW4NDQ2xGkXR4kNaMzNrvyhWbwCvxjz+MS96rF7TW2+9xT/72c/4oYce4u3bt3PsXLFVhJkzZxoArwK4a/LkySa24hAbz5o1a/i6667jsWPH8pQpUzgUCrHW+lt93HzzzYwoRdUrn3zySXxxMc+3+l7wrWMrTi04+7zzzmusLRU734wZM/jBBx/kW265hQHogoICE6sR5V83NzQ0mCeffJKvvvpqfvLJJ7m+vr7pdanCwkIGcNa/L/gxbhlHAOg9tihb9uv2ZxrYg9GvQKF/AaN/d8aAHkxn9uQWZ/VbeO7tN/dLG9p3Gfp1Z5zRLYy+3VgWdlubOaxv/reWuUr+beBquoz0wD333MPM7MUAVFdXx6effjq3a9eu+qSTTqpu165ddV5eXnW7du2qO3fuzAcOHGBmjgHOe/HFFw2ApwG8HA+yJk3FVXAzWmvWWsdA6Pbu3Zv9gMdTOnfuzMyslFKNQIovyOV/fme56wRBFnvJ2rZt2zbseZ5WSpkm447s37/fk1KWAXjXL1jmRiKRRqDFVZVTsRfPLwTm/uUvf2EAnzRTbPbfAbZiifx8BwACA3veRIN6MPUv8Kh/d4N+BRr9CjQKCxQKu7EzsFcEfQsYfQsi6FvA9oDun3W+tOhkAEBRkfUfAFfjOP11wC8///xzZmYVCoWYmdXHH39sAMwDkO1HILTwP7MBvP3qq68aZvb8/fWePXs4JSVlK4C5PshUOBxmrTWvXr2aq6qqNDPrcDjMoVCII5FIo4Rj5sidd97JAKZJKWNLV9MefPBB9ksRGqUURyIR9ivGGWZWGzZsMPv372etdWxN1LvpppsaQRYbR0NDAzOz9+qrrzYFGeKk2dtTpkxpPB8zG3/tUn/55ZdMRP9q0aJFK8uydr/zzjvMzG4UT/pbkj4m2ZnZnTlzJgcCgQNpaWkn8/GWPDrhFg2FJvTufDOidSkV+ndn9Cs4shV2M+ibz+jbzUW/7uwM6LlgzH3jM37A4vYPUfgBoHf//v11nIQwzOxec801bNv29bEqbrHNtm04jjP2nHPOidWGNLHtqquuUgDqFy9erOP6Mq+88oouLCzkDRs2xB5ATJrpr7/+mn23ySd+fUwBQHTv3j0DwIq77rqL9+/fz3HSS3mex2+99Ra3a9eODx48aOLG4N52223aB9lfFy5cqOPG6L799tsawPNNQCaYmbKystoQ0Yb77ruPd+zYEZNQhpnV9u3bDYAviAiO4+QDWHfbbbc1lkWMr9vJzGbz5s18++23M6KMkz1iBtB/qKxzNNxZ9ul8sQ4478L41lKsQNMRZdODkHZQ0txLe/cqfu3Z16r+7RWAm5kqiUgx8wvt2rW7uVOnTvHKPpYuXRppaGg4hZn3EZGIizYFgCTHcb4eOHBgdqzCBxFh79692LRpE3r16oXMzMxG/tmDBw9izZo1WxISEjBo0KBOXbp0ARFh06ZNWLx48Z76+vrn3nnnnSfGjRsXv9DOHTt2TN26deukrKysK/r27Zvdtm1b1NfX44svvlAbN25cCOCMwYMHp8Qs4Vife/bsuQjAxb169ZoQP479+/dj/fr1U4noBma24sLHYwGiWQAeSkpKuqhTp0656enpjWu3y5YtW+sDhjMzM1MqKiruTkhIuLJPnz6ndOnSBampqaiursbGjRuxYsWKr8Ph8OuZmZlPHz58uCZG/0n/yRjyFqMGdDhUXfMFE6WAo4xkPtUPAFaQ0goI8fH1wwde+vyk5+tiJaH/i+LcewJIbiasuQ7Al8c4Lt8vtGqauBBkHIFczDoVWVlZ2ysqKioBnAmgvf+AdwBYIaWs8X1L8dHAFBe7le2PM8cf1wYhxBYpZS/P85KangvABgCZ/v5N4/b3IcoBS81cc+x8iYhWKk6PC6aM3Y94Htygz217CqLctDV+32uklGH/mhpjyf5TICMA3H38oIx1Ow6vNyRawXCUHTYqyTSkkAhF3u/YquO4rbNnR44V4PafavG8qPFecl+P4GMUsP+ObykmNZqGPcdztzYNv/Z5WM1R8hqEHyrdeFwcx+x3xhDjeo1FgTQ3ju8rxx0jOI4/tomDlfwQbnW0c/iSUsdf038UZJl9O6ZWCusrSOsk0mwYEGDDEEQW87RWSzdcv5sQwiX/8SnyqMGZR/EDmh9w3LH8itzkOD4KuI6WrEFx/ZhjjOH7EknM8aQeNjm+ueOomTEc9ZroRwGJgRKA1peCUAzkL4j2t2ABMGQizJ/PRXD/oc4rmawu0Qq8TKyYktODT9fP+/KX3EziSAlHLcr1AMX6A4D1B8H5xeBJRzIAfqIc+N/aShgiBoTjar1OnSEG5rMo7BxB966cPbzTnywBFJXAKi6GjBbSBTGfGOCLGfKExvFTw39nmvoPnm5KNiM5VIu2WqK1CCLLGOQQIagYrbwGSg+kcJtPX2zRd/XbLTPhGJwx7iCN+vmhr+vrUMMMixkGBCaAZTR8p8Jo7CGDsDY4yEA5AR4RGiIedhFhV0IS9jzZFbU/Pbr/jSAjgA1o8lacFxY4P+SiGwm0BJABRjJJSOnElNAov79wgEiNwKrSTKTmeDj9vGq4np+PGWdLER8pGCYQrYDC7Nu+/mTqhWEA1IFQAWBXQgDrUy2882B7zAdHq0P89Dj/Z7bjj8IwoIkAyQQUGI0hzGgvfReiMYgWWTVR1S8GElUDCNvogTcdIjZAdQ18avUjtO7ER0DG0YJhVkz1JHGE4MVOhSAgFYRUrx55LNA6bLAOwPyfHuP/xumyBOLuCegig2hXF8YpmtDFcXCKRYDRSDQaKQwkS0ntAomU7Lnss2izn3H+bZoDv0AwWAOhEPbAoFYAtWBUSRseM3ZHQthvA9uCCdi9bz++eX0Qtv30+P6XgqyEISbRsU3hu55CQuXpCOTbJw0IBGl4g1MbdoVrsVDExhBEVOT5NWCYlWChBKSh+g2H6Q3aH6k5xaB+0rUI/9ix/NT++9v/BaGj2T2mdmovAAAAAElFTkSuQmCC" alt="CFA"></div>
-
-    <div class="brand-title">
-
-      <h1>Casa Cecilia</h1>
-
-      <span>Izq: Cecilia-V3 · Der: CeciliaB</span>
-
-    </div>
-
-  </div>
-
-  <div class="legend-pill"><span>Izq: Cecilia-V3</span><span>·</span><span>Der: CeciliaB</span></div>
-  <div class="spacer"></div>
-
-  <div class="search-wrap">
-
-    <input id="searchInput" class="search-input" type="search" placeholder="Buscar partida..." autocomplete="off">
-
-    <button id="searchClear" class="search-clear" aria-label="Limpiar">×</button>
-
-    <div id="searchResults" class="search-results"></div>
-
-  </div>
-
-  <button id="currBtn" class="pill-btn active" title="Cambiar divisa">US$</button>
-
-  <button id="themeBtn" class="pill-btn" title="Modo oscuro/claro">☾</button>
-
-</header>
-
-
-
-<div id="viewport">
-
-  <div id="stage">
-
-    <svg id="edges"></svg>
-
-    <div id="nodes"></div>
-
-  </div>
-
-</div>
-
-
-
-<div class="hint-pill">
-
-  <span class="hint-dot"></span>
-
-  <span>Toca un bloque para desplegar partidas · Pellizca para zoom</span>
-
-</div>
-
-
-
-<div class="controls">
-
-  <button class="ctrl-btn" id="btnZoomIn" title="Acercar">+</button>
-
-  <button class="ctrl-btn" id="btnZoomOut" title="Alejar">−</button>
-
-  <button class="ctrl-btn" id="btnFit" title="Centrar mapa">⌖</button>
-
-  <button class="ctrl-btn" id="btnCollapse" title="Colapsar todo">⇤</button>
-
-</div>
-
-
-
-<div class="sheet-backdrop" id="sheetBackdrop"></div>
-
-<aside class="sheet" id="detailSheet">
-
-  <div class="sheet-handle"></div>
-
-  <div class="sheet-head">
-
+<div class="wrap">
+  <header>
     <div>
-
-      <span class="n-code" id="shCode">APU</span>
-
-      <h2 class="sheet-title" id="shTitle">Partida</h2>
-
+      <h1 id="hdrTitle">Portal de Presupuestos: Casa Cecilia</h1>
+      <p id="hdrSub">El Gigante, Tola · Constructora Flores Aburto (RUC: 5610706991000K)</p>
     </div>
+    <div class="hdr-actions">
+      <button class="lang-btn" id="langToggle" onclick="toggleLang()">🇺🇸 English</button>
+    </div>
+  </header>
 
-    <button class="sheet-close" id="shClose" aria-label="Cerrar">×</button>
-
+  <div class="hub-grid">
+    <button class="hub-card" id="cardOP1" onclick="selectView('OP1')">
+      <span class="tag" id="tagOP1">Visor 1</span>
+      <h2 id="titleOP1">Opción 1 (V3)</h2>
+      <div class="price">US$ 282,554.43</div>
+      <div class="desc" id="descOP1">Techo 335 m² · Gas completo · Desc. −US$ 7,000</div>
+    </button>
+    <button class="hub-card active" id="cardOP2" onclick="selectView('OP2')">
+      <span class="tag" id="tagOP2">Visor 2</span>
+      <h2 id="titleOP2">Opción 2 (OP3)</h2>
+      <div class="price">US$ 273,863.23</div>
+      <div class="desc" id="descOP2">Techo 291.50 m² · Termosifón solar · Desc. −US$ 5,850</div>
+    </button>
+    <button class="hub-card" id="cardCOMP" onclick="selectView('COMP')">
+      <span class="tag" id="tagCOMP">Comparativo</span>
+      <h2 id="titleCOMP">Opción 1 vs. Opción 2</h2>
+      <div class="price" style="color:var(--green);">−US$ 8,691.20</div>
+      <div class="desc" id="descCOMP">Diferencias partida por partida entre ambas opciones</div>
+    </button>
   </div>
 
-  <div class="sheet-grid" id="shGrid"></div>
+  <div id="content"></div>
 
-  <div class="bar-wrap" id="shBar"></div>
-
-</aside>
-
-
+  <footer id="ftrText">Constructora Flores Aburto · Datos auditados contra presupuestos finales y contratos · 31 dic 2026</footer>
+</div>
 
 <script>
-
-const RAW = {"project":"Casa Cecilia","subtitle":"Playa Gigante, Tola · Presupuesto de Construcción","date":"15/12/2026","tc":36.7,"blocks":[{"id":"MAIN","code":"1. MAIN HOUSE","name":"Main House (Vivienda Principal)","inBase":true,"chapters":[{"code":"A110","name":"Obras Preliminares y Movimiento de Tierras","items":[["APU-PRE-01","Corte, Descapote, Excavación y Desalojo con Maquinaria","GLB",1,0,0,5185.170006209972]],"id":"MAIN_A110_0"},{"code":"B110","name":"Obra Gris, Estructura y Balcón Plydeck","items":[["APU-EST-02","Zapata Aislada Z-1 Concreto Armado f'c=3000 PSI y Acero Gr. 40","UND",9,317.4688288233352,92.57838672611079,0],["APU-EST-03","Zapata Aislada Z-2 Concreto Armado f'c=3000 PSI (1.60x1.60 m)","UND",4,659.3888420630656,192.2870835844084,0],["APU-EST-04","Zapata Corrida ZC-1 Concreto Armado f'c=3000 PSI (Muros Casa)","ML",37.67,104.3053395842883,30.41690770531098,0],["APU-EST-07","Pedestal Estructural PD-1 Concreto Armado f'c=3000 PSI (8 #4)","UND",7,169.6472715012345,49.4715363592773,0],["APU-EST-09","Viga de Cimentación VC-1 Concreto Armado f'c=3000 PSI (4 #4)","ML",31.46,49.31251841102961,14.38022566440763,0],["APU-EST-10","Viga de Cimentación VC-2 Concreto Armado f'c=3000 PSI (4 #4)","ML",24.9,56.32402801293111,16.42488072507785,0],["APU-EST-11","Viga Tensora VT-1 Concreto Armado f'c=3000 PSI","ML",34.87,67.34628342043024,19.63912581330118,0],["APU-EST-15","Columna de Concreto C-1 f'c=3000 PSI (4 #3 y estribos #2)","ML",4.4,53.99823400182256,15.74664639825044,0],["APU-EST-16","Columna de Concreto C-2 f'c=3000 PSI (4 #4 y estribos #2)","ML",1.22,56.06076756393244,16.34811026623494,0],["APU-EST-17","Columna de Concreto C-3 f'c=3000 PSI (4 #4 y estribos #2)","ML",66.37,59.61012225863223,17.38315214033625,0],["APU-EST-19","Columna Circular / Especial C-5 f'c=3000 PSI (12 #5)","ML",12.4,154.6871369999112,45.10895020405871,0],["APU-EST-20","Viga Aérea VE-1 Concreto Armado f'c=3000 PSI (8 #4)","ML",43.68,129.1972340755098,37.67573510923297,0],["APU-EST-21","Viga Aérea VE-2 Concreto Armado f'c=3000 PSI (8 #4)","ML",10.99,88.5214008543501,25.81408862156839,0],["APU-EST-22","Contrapiso / Cascote de Concreto Reforzado","M2",115.11,52.01403559988866,15.16802616748192,0],["APU-EST-23","Losa de Entrepiso Tipo Losacero (Área interior 39.04 m²)","M2",39.04,79.62666383744586,23.22025789358768,0],["APU-EST-24","Construcción de Escalera de Concreto Reforzado","GLB",1,1061.054366767805,309.4184139845798,0],["APU-EST-25","Muro de Mampostería Reforzada Bloque 8\"x8\"x16\" Relleno con Concreto","M2",151.5,68.18973485101934,19.88508814294213,0],["APU-EST-27","Muro Estructural Panel Emmedue / Covintec con Mortero Proyectado","M2",103.68,30.74712582149027,8.96629541731274,0],["APU-EST-28","Columnas Metálicas Main House (Caja 4\"x4\"x1/8\")","GLB",1,3388.34914943018,988.0903869576335,0],["APU-EST-30","Estructura Metálica de Techo Main House (ES-8 y ES-9)","GLB",1,13971.90393685009,4074.404188782837,0],["APU-EST-34","Viga de Amarre VA-1 Concreto Armado f'c=3000 PSI","ML",26.97,79.14598699145266,23.0800857478574,0],["APU-EST-35","Estructura Metálica de Entrepiso y Lámina Gavaldeck (Área interior 39.04 m²)","M2",39.04,111.0491710697813,32.38350405303343,0],["APU-EST-35A","Estructura Metálica Portante de Balcón (Vigas HSS)","M2",82.89,81.70985013623977,23.82775204359673,0],["APU-EST-35B","Deck Exterior de Plycem (Plydeck 30 mm) en Balcón sobre viguetas","M2",82.89,83.44686648501362,18.73297002724795,0],["APU-EST-36","Suministro de Pernos de Anclaje, Espárragos y Arandelas ASTM F1554 Gr. 36","GLB",1,5305.839556645095,0,0]],"id":"MAIN_B110_1"},{"code":"B120","name":"Pisos, Enchapes, Repello y Pintura General","items":[["APU-PAR-01","Acabado Tipo A: Repello Rústico Tradicional + Pintura de Cal Blanco Hueso","M2",294.2,8.613985044269025,2.511959494218714,0],["APU-PAR-04","Colocación de Porcelanato Gran Formato 1.20x2.80 m (MO + materiales auxiliares)","M2",12.5,5.449591280653951,30.23391553133515,0],["APU-PAR-05","Colocación de Enchape Cuarcita Blanco Superior 2 cm (MO + materiales auxiliares)","M2",3.7,5.449591280653951,32.73993460490463,0],["APU-PAR-07","Colocación de Enchape / Piedra Natural Áreas Húmedas (MO + materiales auxiliares)","M2",27.81,5.449591280653951,18.56273569482289,0],["APU-PAR-10","Colocación de Porcelanato Cariño Deco 20x20 cm (MO + materiales auxiliares)","M2",8.86,5.449591280653951,19.80025068119891,0],["APU-PAR-12","Acabado Fino (Pasteado y Lijado) y Pintura General de Paredes (incluye sótano)","M2",294.2,8.733085733704337,2.546690934551789,0],["APU-PAR-15","Pared de Gypsum Completa (Estructura, Lámina, Pasta y Pintura — incluye sótano)","M2",79.25,49.27084785444185,14.36807394256088,0],["APU-PIS-01","Instalación de Piso Porcelanato Limestone 120x120 cm (MO + materiales auxiliares)","M2",53.08,4.407356948228882,14.8946485013624,0],["APU-PIS-02","Instalación de Piso Porcelanato Tipo Madera 20x120 cm (MO + materiales auxiliares)","M2",37.59,4.407356948228882,10.913310626703,0],["APU-PIS-03","Instalación de Piso Porcelanato Limestone 60x120 Antislip (MO + materiales auxiliares)","M2",29.58,4.407356948228882,12.41220708446866,0]],"id":"MAIN_B120_2"},{"code":"B130","name":"Cielos Rasos (Gypsum + PVC), Cubierta y Aislamiento","items":[["APU-CIE-01A","Cielo Raso Gypsum Regular 1/2\" (Áreas secas) con acabado final y pintura","M2",95,0,0,60.05013623978201],["APU-CIE-01B","Cielo Raso Gypsum MR 1/2\" (Baños, Cocina y Lavandería)","M2",39.57,0,0,63.12293053916893],["APU-CIE-02","Cielo Raso de PVC Tipo Madera (C2) sobre entramado metálico portante","M2",219.56,0,0,68.0],["APU-CIE-03","Aislante Térmico y Acústico Espuma Prodex A-10 (C3) bajo cubierta","M2",12.45,0,0,25.24917221559945],["APU-CIE-04","Fascia Perimetral de Tablacemento Durock 1/2\", fino thinset y pintura Black Fox","ML",155,0,0,31.56146526975476],["APU-CUB-01","Cubierta de Lámina Troquelada Cal. 24 Prepintada Color Blanco con sellos de neopreno","M2",335,43.33226176933788,12.63629850737635,0],["APU-CUB-05","Aislante Térmico Reflectivo Prodex en Cubierta de Techo","M2",335,19.17568132709563,5.591899047904365,0]],"id":"MAIN_B130_3"},{"code":"B140","name":"Puertas, Ventanería PVC Nogal y Vidriería","items":[["APU-PUE-01","Puerta Principal P-01 en Madera Sólida","UND",1,928.5557353754398,270.77994486877,0],["APU-PUE-02","Puerta P-02 en Madera Sólida","UND",1,474.0521385863825,138.2402876435222,0],["APU-PUE-03","Puerta Interior P-03 en Madera Sólida","UND",4,474.0521385863825,138.2402876435222,0],["APU-PUE-09","Puerta P-09 en Madera Sólida","UND",2,474.0521385863825,138.2402876435222,0],["APU-PUE-10","Puerta Metálica P-10","UND",2,370.4102443023503,108.0168499422,0],["APU-PUE-13","Puerta / Portón P-13","UND",1,615.7790666174495,179.5698581761471,0],["APU-VEN-01","Suministro e Instalación de Puertas y Ventanas PVC Nogal (14 unidades, 64.40 m², Vidrio Claro 6 mm y Esquinera de Seguridad 6.38 mm)","M2",64.4,0,0,293.25]],"id":"MAIN_B140_4"},{"code":"B150","name":"Carpintería Fina y Muebles Fijos en Teka y Cuarcita","items":[["APU-MUE-01","Conjunto de Gabinetes de Piso de Cocina en Madera Sólida Teka Nogal Claro (MV-01)","C/U",1,0,0,1704.319125340599],["APU-MUE-02","Mueble Vinoteca (Espacio previsto — sin suministro ni fabricación)","UND",0,0,0,0],["APU-MUE-03","Mueble de Isla de Cocina en Madera Sólida Teka (MV-03)","C/U",1,0,0,2436.545119891008],["APU-MUE-04","Encimera / Top de Cocina e Isla en Cuarcita Natural Kouro Black de 4 cm","ML",8.5,0,0,239.2966310027248],["APU-MUE-05","Estantes Flotantes de Pared en Madera Sólida Teka Rústica (e=4 cm)","C/U",1,0,0,1066.777526112057],["APU-MUE-06","Gabinetes de Piso para Lavandería en Madera Teka (MV-05) con top de cuarcita","C/U",1,0,0,927.9070790190735],["APU-MUE-07","Mueble Vanitory Baño Master en Madera Teka con top de cuarcita","UND",1,0,0,1066.777525885559],["APU-MUE-08","Muebles Vanitory para Baño 1 y Powder Room en Madera Sólida Teka","GLB",1,0,0,1610.897188010899],["APU-MUE-09","Closets Concepto Abierto con Cortinas de Bejuco","GLB",1,0,0,2146.179638332085]],"id":"MAIN_B150_5"},{"code":"B160","name":"Cisterna de Concreto Armado","items":[["APU-EST-13","Construcción Integral de Cisterna de Concreto Reforzado Hierro 1/2\"","GLB",1,2443.567724672473,712.5788022863138,0]],"id":"MAIN_B160_6"},{"code":"F110","name":"Instalaciones Eléctricas (Redes, Panel y Cableado)","items":[["APU-ELE-01","Cajas EMT/PVC, Accesorios y Sistema de Puesta a Tierra","GLB",1,1973.701486551198,575.5591822386999,0],["APU-ELE-02","Tubería Eléctrica Conduit PVC Ø1/2\" Durman","ML",450,0.9117386358120849,0.2658758415186607,0],["APU-ELE-03","Tubería Eléctrica Conduit PVC Ø3/4\" Durman","ML",90,1.244225039709951,0.362833564881037,0],["APU-ELE-04","Cableado Eléctrico THHN #12 Viakon (5 Colores)","ML",6200,1.925430041661968,0.5614825482921586,0],["APU-ELE-05","Cableado Eléctrico Protoduro / TSJ 3x12 AWG Condumex","ML",200,7.676551146495427,2.238590552014489,0],["APU-ELE-06","Panel Principal Eléctrico de 36 Espacios y 36 Breakers (31x1P y 5x2P)","GLB",1,851.647562678201,248.3524373217988,0]],"id":"MAIN_F110_7"},{"code":"F120","name":"Sistema Hidrosanitario, Séptico, Pluvial y Montaje de Aparatos","items":[["APU-ART-01","Montaje, Conexión y Pruebas de Inodoros (Suministro Cliente)","UND",3,0,71.25788022863078,0],["APU-ART-02","Montaje, Conexión y Pruebas de Lavamanos (Suministro Cliente)","UND",4,0,71.25788022863078,0],["APU-ART-06","Montaje, Conexión y Pruebas de Fregadero de Cocina (Suministro Cliente)","UND",1,0,85.50945627435695,0],["APU-HID-01","Sistema Hidrosanitario Completo (Fosa Séptica, Trampas de Grasa y Tuberías PVC/CPVC)","GLB",1,4310.226554093168,1256.922836427646,0],["APU-PLU-01","Drenaje Pluvial: Canal y Rejilla de Piedra Cantera y Tuberías PVC Ø6\" y Ø4\"","GLB",1,1254.865907559136,365.9365919797746,0],["APU-ART-ACC","Montaje, Conexión y Pruebas de Griferías, Duchas, Fregadero de Lavandería y Accesorios","GLB",1,0,500,0],["APU-ART-CAL","Mano de Obra de Instalación de Calentadores de Gas LP","GLB",1,0,300,0],["APU-ART-ABL","Mano de Obra de Instalación de Ablandadores y Filtro de Agua bajo Pantry","GLB",1,0,300,0]],"id":"MAIN_F120_8"},{"code":"F130","name":"Red de Gas Licuado de Petróleo (Gas LP)","items":[["APU-GAS-01","Red de Gas LP (Manifold 1\" y Tubería HG Ced-40 Ø1\", 3/4\" y 1/2\")","GLB",1,0,0,3815.714760217983]],"id":"MAIN_F130_9"},{"code":"F140","name":"Climatización / Aires Acondicionados","items":[["APU-AC-01","Suministro e Instalación de Aire Acondicionado 24,000 BTU Marca LG","UND",3,1316.076294277929,131.60762942779292,0]],"id":"MAIN_F140_10"},{"code":"G110","name":"Barandal Exterior con Cable de Acero Inoxidable","items":[["APU-EXT-01","Barandal de Seguridad con Cable de Acero Inoxidable para Terrazas","ML",54,49.27084785444185,14.36807394256088,0]],"id":"MAIN_G110_11"}],"color":"#2D4A3E","accent":"#6ED000"},{"id":"CARPORT","code":"2. CARPORT","name":"Carport / Hardcourt (Cimentación, Cascote y Muro)","inBase":true,"chapters":[{"code":"C110","name":"Cimentación, Cascote con Esperas y Muro","items":[["APU-EST-02","Zapata Aislada Z-1 Concreto Armado f'c=3000 PSI","UND",6,317.4688288233352,92.57838672611079,0],["APU-EST-03","Zapata Aislada Z-2 Concreto Armado f'c=3000 PSI (1.60x1.60 m)","UND",2,659.3888420630656,192.2870835844084,0],["APU-EST-04","Zapata Corrida ZC-1 Concreto Armado f'c=3000 PSI","ML",6,104.3053395842883,30.41690770531098,0],["APU-EST-07","Pedestal Estructural PD-1 Concreto Armado (8 #4)","UND",6,169.6472715012345,49.4715363592773,0],["APU-EST-08","Pedestal Estructural PD-2 Concreto Armado (14 #4)","UND",2,380.2238093906765,110.8786238910827,0],["APU-EST-09","Viga de Cimentación VC-1 Concreto Armado (4 #4)","ML",5.41,49.31251841102961,14.38022566440763,0],["APU-EST-11","Viga Tensora VT-1 Concreto Armado f'c=3000 PSI","ML",5.96,67.34628342043024,19.63912581330118,0],["APU-EST-22","Contrapiso / Cascote de Concreto Reforzado con Esperas","M2",12.56,52.01403559988866,15.16802616748192,0],["APU-EST-25","Muro de Mampostería de Bloque","M2",7.2,68.18973485101937,19.88508814294213,0]],"id":"CARPORT_C110_0"}],"color":"#0D5C4C","accent":"#00A896"},{"id":"MURO_ENTRADA","code":"3. MURO ENTRADA","name":"Muro Perimetral (Entrada) y Portón Vehicular P-12","inBase":true,"chapters":[{"code":"D110","name":"Muro Perimetral de Entrada, Preliminares y Portón P-12","items":[["APU-EST-06","Zapata Corrida ZC-3 de Muro Perimetral (Concreto Armado)","ML",6.27,52.63564726956193,15.34929689494758,0],["APU-EST-26","Muro de Bloque de 6\" (Muro Perimetral Entrada)","M2",14.24,36.14083272358378,10.53917640005382,0],["APU-EXT-08","Viga VC-1 de Muro Perimetral","ML",6.27,27.01906764769074,7.879141089025877,0],["APU-PRE-01","Corte, Descapote, Excavación y Desalojo con Maquinaria","GLB",1,0,0,915.0300010958788],["APU-PUE-12","Portón Vehicular Corredizo P-12 (Sin motor — incluye espera eléctrica)","UND",1,3030.023978593804,883.5977148350106,0]],"id":"MURO_ENTRADA_D110_0"}],"color":"#1E5631","accent":"#84CC16"},{"id":"APARTE","code":"4. EXTRAS / OPC.","name":"Extras y Opcionales (Equipos, Solar, Acabados y Big Sky)","inBase":false,"chapters":[{"code":"EQUIPOS","name":"Calentadores de Gas LP, Ablandadores y Filtro","items":[["APU-CAL-01","Suministro de Calentadores de Gas LP","GLB",1,3200,0,0],["APU-ABL-01","Suministro de Ablandadores y Filtro de Agua bajo Pantry","GLB",1,1966.6599999999999,0,0]],"id":"APARTE_EQUIPOS_0"},{"code":"SOLAR","name":"Sistema Solar Fotovoltaico 15kW / 32kWh","items":[["APU-SOL-01","Sistema Solar Fotovoltaico Aislado 15kW / 32kWh (24 Módulos 635W + Inversor Luxpower 15K + 2 Baterías 16kWh)","GLB",1,0,0,23784.175]],"id":"APARTE_SOLAR_1"},{"code":"ACABADOS","name":"Suministro de Acabados (Pisos y Enchapes)","items":[["APU-PAR-04S","Suministro Porcelanato Timeless / Gran Formato 1.20x2.80 m","M2",12.5,320.6060375620223,0,0],["APU-PAR-05S","Suministro Enchape Cuarcita Blanco Superior 2 cm","M2",3.7,85.6728857426909,0,0],["APU-PAR-07S","Suministro Enchape Piedra Natural Áreas Húmedas","M2",27.81,65.9382151693248,0,0],["APU-PAR-10S","Suministro Porcelanato Cariño Deco Infantas 20x20 cm","M2",8.86,89.13312730718843,0,0],["APU-PIS-01S","Suministro Piso Porcelanato Limestone Beige 120x120 cm","M2",53.08,104.81300815898682,0,0],["APU-PIS-02S","Suministro Piso Porcelanato Tipo Madera 20x120 cm","M2",37.59,76.34869924171089,0,0],["APU-PIS-03S","Suministro Piso Porcelanato Limestone 60x120 Antislip","M2",29.58,96.60492909083206,0,0]],"id":"APARTE_ACABADOS_2"},{"code":"BIG SKY","name":"Piedra Natural Tipo Big Sky (Suministro e Instalación)","items":[["APU-PAR-06","Suministro e Instalación de Piedra Natural Tipo Big Sky (70 m²)","M2",70,42.23530556636823,25.34313351498637,0]],"id":"APARTE_BIG SKY_3"}],"color":"#9A6B15","accent":"#F59E0B","badge":"EXTRAS / OPC."}]};
-
-const CMP_B = {"I||1. MAIN HOUSE||A110||APU-PRE-01": 5185.17, "C||1. MAIN HOUSE||A110": 5185.17, "I||1. MAIN HOUSE||B110||APU-EST-02": 3690.42, "I||1. MAIN HOUSE||B110||APU-EST-03": 3406.7, "I||1. MAIN HOUSE||B110||APU-EST-04": 5074.99, "I||1. MAIN HOUSE||B110||APU-EST-07": 1533.83, "I||1. MAIN HOUSE||B110||APU-EST-09": 2003.77, "I||1. MAIN HOUSE||B110||APU-EST-10": 1811.45, "I||1. MAIN HOUSE||B110||APU-EST-11": 3033.18, "I||1. MAIN HOUSE||B110||APU-EST-15": 306.88, "I||1. MAIN HOUSE||B110||APU-EST-16": 88.34, "I||1. MAIN HOUSE||B110||APU-EST-17": 5110.04, "I||1. MAIN HOUSE||B110||APU-EST-19": 2477.47, "I||1. MAIN HOUSE||B110||APU-EST-20": 7289.01, "I||1. MAIN HOUSE||B110||APU-EST-21": 1256.55, "I||1. MAIN HOUSE||B110||APU-EST-22": 7733.33, "I||1. MAIN HOUSE||B110||APU-EST-23": 4015.14, "I||1. MAIN HOUSE||B110||APU-EST-24": 1370.47, "I||1. MAIN HOUSE||B110||APU-EST-25": 13343.34, "I||1. MAIN HOUSE||B110||APU-EST-27": 4117.49, "I||1. MAIN HOUSE||B110||APU-EST-28": 3950.59, "I||1. MAIN HOUSE||B110||APU-EST-30": 15324.72, "I||1. MAIN HOUSE||B110||APU-EST-34": 2757.04, "I||1. MAIN HOUSE||B110||APU-EST-35": 5599.61, "I||1. MAIN HOUSE||B110||APU-EST-35A": 8748.01, "I||1. MAIN HOUSE||B110||APU-EST-35B": 8469.69, "I||1. MAIN HOUSE||B110||APU-EST-36": 5305.84, "C||1. MAIN HOUSE||B110": 117817.9, "I||1. MAIN HOUSE||B120||APU-PAR-01": 3273.25, "I||1. MAIN HOUSE||B120||APU-PAR-04": 446.04, "I||1. MAIN HOUSE||B120||APU-PAR-05": 141.3, "I||1. MAIN HOUSE||B120||APU-PAR-07": 667.78, "I||1. MAIN HOUSE||B120||APU-PAR-10": 223.71, "I||1. MAIN HOUSE||B120||APU-PAR-12": 3318.51, "I||1. MAIN HOUSE||B120||APU-PAR-15": 5043.38, "I||1. MAIN HOUSE||B120||APU-PIS-01": 1024.55, "I||1. MAIN HOUSE||B120||APU-PIS-02": 575.9, "I||1. MAIN HOUSE||B120||APU-PIS-03": 497.52, "C||1. MAIN HOUSE||B120": 15211.97, "I||1. MAIN HOUSE||B130||APU-CIE-01A": 5704.76, "I||1. MAIN HOUSE||B130||APU-CIE-01B": 2497.77, "I||1. MAIN HOUSE||B130||APU-CIE-02": 11972.08, "I||1. MAIN HOUSE||B130||APU-CIE-03": 314.35, "I||1. MAIN HOUSE||B130||APU-CIE-04": 4892.03, "I||1. MAIN HOUSE||B130||APU-CUB-01": 15484.15, "I||1. MAIN HOUSE||B130||APU-CUB-05": 6852.15, "C||1. MAIN HOUSE||B130": 47717.3, "I||1. MAIN HOUSE||B140||APU-PUE-01": 1199.34, "I||1. MAIN HOUSE||B140||APU-PUE-02": 612.29, "I||1. MAIN HOUSE||B140||APU-PUE-03": 2449.17, "I||1. MAIN HOUSE||B140||APU-PUE-09": 1224.58, "I||1. MAIN HOUSE||B140||APU-PUE-10": 956.85, "I||1. MAIN HOUSE||B140||APU-PUE-13": 795.35, "I||1. MAIN HOUSE||B140||APU-VEN-01": 18885.3, "C||1. MAIN HOUSE||B140": 26122.89, "I||1. MAIN HOUSE||B150||APU-MUE-01": 1704.32, "I||1. MAIN HOUSE||B150||APU-MUE-02": 0, "I||1. MAIN HOUSE||B150||APU-MUE-03": 2436.55, "I||1. MAIN HOUSE||B150||APU-MUE-04": 2034.02, "I||1. MAIN HOUSE||B150||APU-MUE-05": 1066.78, "I||1. MAIN HOUSE||B150||APU-MUE-06": 927.91, "I||1. MAIN HOUSE||B150||APU-MUE-07": 1066.78, "I||1. MAIN HOUSE||B150||APU-MUE-08": 1610.9, "I||1. MAIN HOUSE||B150||APU-MUE-09": 2146.18, "C||1. MAIN HOUSE||B150": 12993.42, "I||1. MAIN HOUSE||B160||APU-EST-13": 3156.15, "C||1. MAIN HOUSE||B160": 3156.15, "I||1. MAIN HOUSE||F110||APU-ELE-01": 2549.26, "I||1. MAIN HOUSE||F110||APU-ELE-02": 529.93, "I||1. MAIN HOUSE||F110||APU-ELE-03": 144.64, "I||1. MAIN HOUSE||F110||APU-ELE-04": 15418.86, "I||1. MAIN HOUSE||F110||APU-ELE-05": 1983.03, "I||1. MAIN HOUSE||F110||APU-ELE-06": 1100.0, "C||1. MAIN HOUSE||F110": 21725.71, "I||1. MAIN HOUSE||F120||APU-ART-01": 213.77, "I||1. MAIN HOUSE||F120||APU-ART-02": 285.03, "I||1. MAIN HOUSE||F120||APU-ART-06": 85.51, "I||1. MAIN HOUSE||F120||APU-HID-01": 5567.15, "I||1. MAIN HOUSE||F120||APU-PLU-01": 1620.8, "I||1. MAIN HOUSE||F120||APU-ART-ACC": 500, "I||1. MAIN HOUSE||F120||APU-ART-CAL": 300, "I||1. MAIN HOUSE||F120||APU-ART-ABL": 300, "C||1. MAIN HOUSE||F120": 8872.27, "I||1. MAIN HOUSE||F130||APU-GAS-01": 3815.71, "C||1. MAIN HOUSE||F130": 3815.71, "I||1. MAIN HOUSE||F140||APU-AC-01": 4343.05, "C||1. MAIN HOUSE||F140": 4343.05, "I||1. MAIN HOUSE||G110||APU-EXT-01": 3436.5, "C||1. MAIN HOUSE||G110": 3436.5, "B||1. MAIN HOUSE": 270398.04, "I||2. CARPORT||C110||APU-EST-02": 2460.28, "I||2. CARPORT||C110||APU-EST-03": 1703.35, "I||2. CARPORT||C110||APU-EST-04": 808.33, "I||2. CARPORT||C110||APU-EST-07": 1314.71, "I||2. CARPORT||C110||APU-EST-08": 982.2, "I||2. CARPORT||C110||APU-EST-09": 344.58, "I||2. CARPORT||C110||APU-EST-11": 518.43, "I||2. CARPORT||C110||APU-EST-22": 843.81, "I||2. CARPORT||C110||APU-EST-25": 634.14, "C||2. CARPORT||C110": 9609.84, "B||2. CARPORT": 9609.84, "I||3. MURO ENTRADA||D110||APU-EST-06": 426.27, "I||3. MURO ENTRADA||D110||APU-EST-26": 664.72, "I||3. MURO ENTRADA||D110||APU-EXT-08": 218.81, "I||3. MURO ENTRADA||D110||APU-PRE-01": 915.03, "I||3. MURO ENTRADA||D110||APU-PUE-12": 3913.62, "C||3. MURO ENTRADA||D110": 6138.45, "B||3. MURO ENTRADA": 6138.45, "I||4. EXTRAS / OPC.||EQUIPOS||APU-CAL-01": 3200, "I||4. EXTRAS / OPC.||EQUIPOS||APU-ABL-01": 1966.66, "C||4. EXTRAS / OPC.||EQUIPOS": 5166.66, "I||4. EXTRAS / OPC.||SOLAR||APU-SOL-01": 23784.17, "C||4. EXTRAS / OPC.||SOLAR": 23784.17, "I||4. EXTRAS / OPC.||ACABADOS||APU-PAR-04S": 4007.58, "I||4. EXTRAS / OPC.||ACABADOS||APU-PAR-05S": 316.99, "I||4. EXTRAS / OPC.||ACABADOS||APU-PAR-07S": 1833.74, "I||4. EXTRAS / OPC.||ACABADOS||APU-PAR-10S": 789.72, "I||4. EXTRAS / OPC.||ACABADOS||APU-PIS-01S": 5563.47, "I||4. EXTRAS / OPC.||ACABADOS||APU-PIS-02S": 2869.95, "I||4. EXTRAS / OPC.||ACABADOS||APU-PIS-03S": 2857.57, "C||4. EXTRAS / OPC.||ACABADOS": 18239.02, "I||4. EXTRAS / OPC.||BIG SKY||APU-PAR-06": 4730.49, "C||4. EXTRAS / OPC.||BIG SKY": 4730.49, "B||4. EXTRAS / OPC.": 51920.35, "ROOT": 286146.33};
-let currency = 'USD';
-
-const TC = RAW.tc || 36.70;
-
-
-
-function fmt(usd) {
-
-  const val = currency === 'USD' ? usd : usd * TC;
-
-  const sym = currency === 'USD' ? 'US$ ' : 'C$ ';
-
-  return sym + val.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-
-}
-
-function fmtShort(usd) {
-
-  const val = currency === 'USD' ? usd : usd * TC;
-
-  const sym = currency === 'USD' ? '$' : 'C$';
-
-  return sym + val.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 });
-
-}
-
-
-
-const nodeMap = new Map();
-
-const flatItems = [];
-
-
-
-function buildTree() {
-
-  let baseTotal = 0, baseMat = 0, baseLab = 0, baseSub = 0, aparteTotal = 0;
-
-
-
-  const blockNodes = RAW.blocks.map(b => {
-
-    let bTot = 0, bMat = 0, bLab = 0, bSub = 0;
-
-    const chNodes = b.chapters.map(ch => {
-
-      let cTot = 0, cMat = 0, cLab = 0, cSub = 0;
-
-      const itemNodes = ch.items.map((it, idx) => {
-
-        const [code, desc, unit, qty, uMat, uLab, uSub] = it;
-
-        const tMat = qty * uMat, tLab = qty * uLab, tSub = qty * uSub;
-
-        const tot = tMat + tLab + tSub;
-
-        cMat += tMat; cLab += tLab; cSub += tSub; cTot += tot;
-
-        const node = {
-
-          id: `${ch.id}__${idx}`,
-
-          level: 3, code, title: desc,
-
-          unit, qty, uMat, uLab, uSub,
-
-          tMat, tLab, tSub, total: tot,
-
-          color: b.color, accent: b.accent, inBase: b.inBase,
-
-          parentId: ch.id, blockName: b.name, chapterName: ch.name,
-
-          children: [], expanded: false, _h: 80
-
-        };
-
-        nodeMap.set(node.id, node);
-
-        flatItems.push(node);
-
-        return node;
-
-      });
-
-      bMat += cMat; bLab += cLab; bSub += cSub; bTot += cTot;
-
-      const cNode = {
-
-        id: ch.id, level: 2, code: ch.code, title: ch.name,
-
-        tMat: cMat, tLab: cLab, tSub: cSub, total: cTot,
-
-        color: b.color, accent: b.accent, inBase: b.inBase,
-
-        parentId: b.id, children: itemNodes, expanded: false, _h: 80
-
-      };
-
-      nodeMap.set(cNode.id, cNode);
-
-      return cNode;
-
-    });
-
-
-
-    if (b.inBase) {
-
-      baseMat += bMat; baseLab += bLab; baseSub += bSub; baseTotal += bTot;
-
-    } else {
-
-      aparteTotal += bTot;
-
+const DATA = {"OP1": {"label": "Opción 1 (Techo 335 m² — Sin Reducción)", "file": "Presupuesto Final Opcion 1 V3 - Casa Cecilia.xlsx", "pre_discount": 289554.43, "discount": 7000.0, "factor": 0.97582493, "total_base": 282554.43, "total_extras": 45928.37, "grand_total": 328482.8, "payments": [98894.05, 70638.61, 56510.89, 42383.16, 14127.72], "items": [{"block": "1. MAIN HOUSE", "code": "APU-PRE-01", "desc": "Corte, Descapote, Excavación y Desalojo con Maquinaria", "unit": "GLB", "qty": 1.0, "total": 5059.82}, {"block": "1. MAIN HOUSE", "code": "APU-EST-02", "desc": "Zapata Aislada Z-1 Concreto Armado f'c=3000 PSI y Acero Gr. 40", "unit": "UND", "qty": 9.0, "total": 3601.21}, {"block": "1. MAIN HOUSE", "code": "APU-EST-03", "desc": "Zapata Aislada Z-2 Concreto Armado f'c=3000 PSI (1.60x1.60 m)", "unit": "UND", "qty": 4.0, "total": 3324.35}, {"block": "1. MAIN HOUSE", "code": "APU-EST-04", "desc": "Zapata Corrida ZC-1 Concreto Armado f'c=3000 PSI (Muros Casa)", "unit": "ML", "qty": 37.67, "total": 4952.3}, {"block": "1. MAIN HOUSE", "code": "APU-EST-07", "desc": "Pedestal Estructural PD-1 Concreto Armado f'c=3000 PSI (8 #4)", "unit": "UND", "qty": 7.0, "total": 1496.75}, {"block": "1. MAIN HOUSE", "code": "APU-EST-09", "desc": "Viga de Cimentación VC-1 Concreto Armado f'c=3000 PSI (4 #4)", "unit": "ML", "qty": 31.46, "total": 1955.33}, {"block": "1. MAIN HOUSE", "code": "APU-EST-10", "desc": "Viga de Cimentación VC-2 Concreto Armado f'c=3000 PSI (4 #4)", "unit": "ML", "qty": 24.9, "total": 1767.66}, {"block": "1. MAIN HOUSE", "code": "APU-EST-11", "desc": "Viga Tensora VT-1 Concreto Armado f'c=3000 PSI", "unit": "ML", "qty": 34.87, "total": 2959.85}, {"block": "1. MAIN HOUSE", "code": "APU-EST-15", "desc": "Columna de Concreto C-1 f'c=3000 PSI (4 #3 y estribos #2)", "unit": "ML", "qty": 4.4, "total": 299.46}, {"block": "1. MAIN HOUSE", "code": "APU-EST-16", "desc": "Columna de Concreto C-2 f'c=3000 PSI (4 #4 y estribos #2)", "unit": "ML", "qty": 1.22, "total": 86.2}, {"block": "1. MAIN HOUSE", "code": "APU-EST-17", "desc": "Columna de Concreto C-3 f'c=3000 PSI (4 #4 y estribos #2)", "unit": "ML", "qty": 66.37, "total": 4986.5}, {"block": "1. MAIN HOUSE", "code": "APU-EST-19", "desc": "Columna Circular / Especial C-5 f'c=3000 PSI (12 #5)", "unit": "ML", "qty": 12.4, "total": 2417.58}, {"block": "1. MAIN HOUSE", "code": "APU-EST-20", "desc": "Viga Aérea VE-1 Concreto Armado f'c=3000 PSI (8 #4)", "unit": "ML", "qty": 43.68, "total": 7112.8}, {"block": "1. MAIN HOUSE", "code": "APU-EST-21", "desc": "Viga Aérea VE-2 Concreto Armado f'c=3000 PSI (8 #4)", "unit": "ML", "qty": 10.99, "total": 1226.17}, {"block": "1. MAIN HOUSE", "code": "APU-EST-22", "desc": "Contrapiso / Cascote de Concreto Reforzado", "unit": "M2", "qty": 115.11, "total": 7546.37}, {"block": "1. MAIN HOUSE", "code": "APU-EST-23", "desc": "Losa de Entrepiso Tipo Losacero (Área interior 39.04 m²)", "unit": "M2", "qty": 39.04, "total": 3918.08}, {"block": "1. MAIN HOUSE", "code": "APU-EST-24", "desc": "Construcción de Escalera de Concreto Reforzado", "unit": "GLB", "qty": 1.0, "total": 1337.34}, {"block": "1. MAIN HOUSE", "code": "APU-EST-25", "desc": "Muro de Mampostería Reforzada Bloque 8\"x8\"x16\" Relleno con Concreto", "unit": "M2", "qty": 151.5, "total": 13020.76}, {"block": "1. MAIN HOUSE", "code": "APU-EST-27", "desc": "Muro Estructural Panel Emmedue / Covintec con Mortero Proyectado", "unit": "M2", "qty": 103.68, "total": 4017.94}, {"block": "1. MAIN HOUSE", "code": "APU-EST-28", "desc": "Columnas Metálicas Main House (Caja 4\"x4\"x1/8\")", "unit": "GLB", "qty": 1.0, "total": 4270.64}, {"block": "1. MAIN HOUSE", "code": "APU-EST-30", "desc": "Estructura Metálica de Techo Main House (ES-8 y ES-9)", "unit": "GLB", "qty": 1.0, "total": 17610.04}, {"block": "1. MAIN HOUSE", "code": "APU-EST-34", "desc": "Viga de Amarre VA-1 Concreto Armado f'c=3000 PSI", "unit": "ML", "qty": 26.97, "total": 2690.38}, {"block": "1. MAIN HOUSE", "code": "APU-EST-35", "desc": "Estructura Metálica de Entrepiso y Lámina Gavaldeck (Área interior 39.04 m²)", "unit": "M2", "qty": 39.04, "total": 5464.24}, {"block": "1. MAIN HOUSE", "code": "APU-EST-35A", "desc": "Estructura Metálica Portante de Balcón (Vigas HSS)", "unit": "M2", "qty": 82.89, "total": 8536.53}, {"block": "1. MAIN HOUSE", "code": "APU-EST-35B", "desc": "Deck Exterior de Plycem (Plydeck 30 mm) en Balcón sobre viguetas", "unit": "M2", "qty": 82.89, "total": 8264.93}, {"block": "1. MAIN HOUSE", "code": "APU-EST-36", "desc": "Suministro de Pernos de Anclaje, Espárragos y Arandelas ASTM F1554 Gr. 36", "unit": "GLB", "qty": 1.0, "total": 5177.57}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-01", "desc": "Acabado Tipo A: Repello Rústico Tradicional + Pintura de Cal Blanco Hueso", "unit": "M2", "qty": 294.2, "total": 3194.1}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-04", "desc": "Colocación de Porcelanato Gran Formato 1.20x2.80 m (MO + materiales auxiliares)", "unit": "M2", "qty": 12.5, "total": 435.26}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-05", "desc": "Colocación de Enchape Cuarcita Blanco Superior 2 cm (MO + materiales auxiliares)", "unit": "M2", "qty": 3.7, "total": 137.88}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-07", "desc": "Colocación de Enchape / Piedra Natural Áreas Húmedas (MO + materiales auxiliares)", "unit": "M2", "qty": 27.81, "total": 651.64}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-10", "desc": "Colocación de Porcelanato Cariño Deco 20x20 cm (MO + materiales auxiliares)", "unit": "M2", "qty": 8.86, "total": 218.31}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-12", "desc": "Acabado Fino (Pasteado y Lijado) y Pintura General de Paredes (incluye sótano)", "unit": "M2", "qty": 249.44, "total": 2745.61}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-15", "desc": "Pared de Gypsum Completa (Estructura, Lámina, Pasta y Pintura — incluye sótano)", "unit": "M2", "qty": 79.25, "total": 4921.46}, {"block": "1. MAIN HOUSE", "code": "APU-PIS-01", "desc": "Instalación de Piso Porcelanato Limestone 120x120 cm (MO + materiales auxiliares)", "unit": "M2", "qty": 53.08, "total": 999.78}, {"block": "1. MAIN HOUSE", "code": "APU-PIS-02", "desc": "Instalación de Piso Porcelanato Tipo Madera 20x120 cm (MO + materiales auxiliares)", "unit": "M2", "qty": 37.59, "total": 561.98}, {"block": "1. MAIN HOUSE", "code": "APU-PIS-03", "desc": "Instalación de Piso Porcelanato Limestone 60x120 Antislip (MO + materiales auxiliares)", "unit": "M2", "qty": 29.58, "total": 485.49}, {"block": "1. MAIN HOUSE", "code": "APU-CIE-01A", "desc": "Cielo Raso Gypsum Regular 1/2\" (Áreas secas) con acabado final y pintura", "unit": "M2", "qty": 95.0, "total": 5566.85}, {"block": "1. MAIN HOUSE", "code": "APU-CIE-01B", "desc": "Cielo Raso Gypsum MR 1/2\" (Baños, Cocina y Lavandería)", "unit": "M2", "qty": 39.57, "total": 2437.39}, {"block": "1. MAIN HOUSE", "code": "APU-CIE-02", "desc": "Cielo Raso de PVC Tipo Madera (C2) sobre entramado metálico portante", "unit": "M2", "qty": 219.56, "total": 14569.15}, {"block": "1. MAIN HOUSE", "code": "APU-CIE-03", "desc": "Aislante Térmico y Acústico Espuma Prodex A-10 (C3) bajo cubierta", "unit": "M2", "qty": 12.45, "total": 306.75}, {"block": "1. MAIN HOUSE", "code": "APU-CIE-04", "desc": "Fascia Perimetral de Tablacemento Durock 1/2\", fino thinset y pintura Black Fox", "unit": "ML", "qty": 150.72, "total": 4641.95}, {"block": "1. MAIN HOUSE", "code": "APU-CUB-01", "desc": "Cubierta de Lámina Troquelada Cal. 24 Prepintada Color Blanco con sellos de neopreno", "unit": "M2", "qty": 335.0, "total": 18296.19}, {"block": "1. MAIN HOUSE", "code": "APU-CUB-05", "desc": "Aislante Térmico Reflectivo Prodex en Cubierta de Techo", "unit": "M2", "qty": 134.57, "total": 3252.4}, {"block": "1. MAIN HOUSE", "code": "APU-PUE-01", "desc": "Puerta Principal P-01 en Madera Sólida", "unit": "UND", "qty": 1.0, "total": 1170.34}, {"block": "1. MAIN HOUSE", "code": "APU-PUE-02", "desc": "Puerta P-02 en Madera Sólida", "unit": "UND", "qty": 1.0, "total": 597.49}, {"block": "1. MAIN HOUSE", "code": "APU-PUE-03", "desc": "Puerta Interior P-03 en Madera Sólida", "unit": "UND", "qty": 4.0, "total": 2389.96}, {"block": "1. MAIN HOUSE", "code": "APU-PUE-09", "desc": "Puerta P-09 en Madera Sólida", "unit": "UND", "qty": 2.0, "total": 1194.98}, {"block": "1. MAIN HOUSE", "code": "APU-PUE-10", "desc": "Puerta Metálica P-10", "unit": "UND", "qty": 2.0, "total": 933.72}, {"block": "1. MAIN HOUSE", "code": "APU-PUE-13", "desc": "Puerta / Portón P-13", "unit": "UND", "qty": 1.0, "total": 776.12}, {"block": "1. MAIN HOUSE", "code": "APU-VEN-01", "desc": "Suministro e Instalación de Puertas y Ventanas PVC Nogal (14 unidades, 64.40 m², Vidrio Claro 6 mm y Esquinera de Seguridad 6.38 mm)", "unit": "M2", "qty": 64.4, "total": 18428.75}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-01", "desc": "Conjunto de Gabinetes de Piso de Cocina en Madera Sólida Teka Nogal Claro (MV-01)", "unit": "C/U", "qty": 1.0, "total": 1663.12}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-02", "desc": "Mueble Vinoteca (Espacio previsto — sin suministro ni fabricación)", "unit": "UND", "qty": 0.0, "total": 0.0}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-03", "desc": "Mueble de Isla de Cocina en Madera Sólida Teka (MV-03)", "unit": "C/U", "qty": 1.0, "total": 2377.64}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-04", "desc": "Encimera / Top de Cocina e Isla en Cuarcita Natural Kouro Black de 4 cm", "unit": "ML", "qty": 8.5, "total": 1984.85}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-05", "desc": "Estantes Flotantes de Pared en Madera Sólida Teka Rústica (e=4 cm)", "unit": "C/U", "qty": 1.0, "total": 1040.99}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-06", "desc": "Gabinetes de Piso para Lavandería en Madera Teka (MV-05) con top de cuarcita", "unit": "C/U", "qty": 1.0, "total": 905.47}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-07", "desc": "Mueble Vanitory Baño Master en Madera Teka con top de cuarcita", "unit": "UND", "qty": 1.0, "total": 1040.99}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-08", "desc": "Muebles Vanitory para Baño 1 y Powder Room en Madera Sólida Teka", "unit": "GLB", "qty": 1.0, "total": 1571.95}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-09", "desc": "Closets Concepto Abierto con Cortinas de Bejuco", "unit": "GLB", "qty": 1.0, "total": 2094.3}, {"block": "1. MAIN HOUSE", "code": "APU-TAN-2500", "desc": "Torre metálica 2,500 L ($747.50) + Tanque Plastitank 2,500 L ($605.13) [Cisterna concreto eliminada]", "unit": "GLB", "qty": 1.0, "total": 1319.93}, {"block": "1. MAIN HOUSE", "code": "APU-ELE-01", "desc": "Cajas EMT/PVC, Accesorios y Sistema de Puesta a Tierra", "unit": "GLB", "qty": 1.0, "total": 2487.63}, {"block": "1. MAIN HOUSE", "code": "APU-ELE-02", "desc": "Tubería Eléctrica Conduit PVC Ø1/2\" Durman", "unit": "ML", "qty": 450.0, "total": 517.1}, {"block": "1. MAIN HOUSE", "code": "APU-ELE-03", "desc": "Tubería Eléctrica Conduit PVC Ø3/4\" Durman", "unit": "ML", "qty": 90.0, "total": 141.14}, {"block": "1. MAIN HOUSE", "code": "APU-ELE-04", "desc": "Cableado Eléctrico THHN #12 Viakon (5 Colores)", "unit": "ML", "qty": 6200.0, "total": 15046.16}, {"block": "1. MAIN HOUSE", "code": "APU-ELE-05", "desc": "Cableado Eléctrico Protoduro / TSJ 3x12 AWG Condumex", "unit": "ML", "qty": 200.0, "total": 1935.1}, {"block": "1. MAIN HOUSE", "code": "APU-ELE-06", "desc": "Panel Principal Eléctrico de 36 Espacios y 36 Breakers (31x1P y 5x2P)", "unit": "GLB", "qty": 1.0, "total": 1073.41}, {"block": "1. MAIN HOUSE", "code": "APU-ART-01", "desc": "Montaje, Conexión y Pruebas de Inodoros (Suministro Cliente)", "unit": "UND", "qty": 3.0, "total": 208.61}, {"block": "1. MAIN HOUSE", "code": "APU-ART-02", "desc": "Montaje, Conexión y Pruebas de Lavamanos (Suministro Cliente)", "unit": "UND", "qty": 4.0, "total": 278.14}, {"block": "1. MAIN HOUSE", "code": "APU-ART-06", "desc": "Montaje, Conexión y Pruebas de Fregadero de Cocina (Suministro Cliente)", "unit": "UND", "qty": 1.0, "total": 83.44}, {"block": "1. MAIN HOUSE", "code": "APU-HID-01", "desc": "Sistema Hidrosanitario Completo (Fosa Séptica, Trampas de Grasa y Tuberías PVC/CPVC)", "unit": "GLB", "qty": 1.0, "total": 5432.56}, {"block": "1. MAIN HOUSE", "code": "APU-PLU-01", "desc": "Drenaje Pluvial: Canal y Rejilla de Piedra Cantera y Tuberías PVC Ø6\" y Ø4\"", "unit": "GLB", "qty": 1.0, "total": 1581.62}, {"block": "1. MAIN HOUSE", "code": "APU-ART-ACC", "desc": "Montaje, Conexión y Pruebas de Griferías, Duchas, Fregadero de Lavandería y Accesorios", "unit": "GLB", "qty": 1.0, "total": 487.91}, {"block": "1. MAIN HOUSE", "code": "APU-ART-CAL", "desc": "Mano de Obra de Instalación de Calentadores de Gas LP", "unit": "GLB", "qty": 1.0, "total": 292.75}, {"block": "1. MAIN HOUSE", "code": "APU-ART-ABL", "desc": "Mano de Obra de Instalación de Ablandadores y Filtro de Agua bajo Pantry", "unit": "GLB", "qty": 1.0, "total": 292.75}, {"block": "1. MAIN HOUSE", "code": "APU-GAS-01", "desc": "Red de Gas LP (Manifold 1\" y Tubería HG Ced-40 Ø1\", 3/4\" y 1/2\")", "unit": "GLB", "qty": 1.0, "total": 3723.47}, {"block": "1. MAIN HOUSE", "code": "APU-AC-01", "desc": "Suministro e Instalación de Aire Acondicionado 24,000 BTU Marca LG", "unit": "UND", "qty": 3.0, "total": 4238.06}, {"block": "1. MAIN HOUSE", "code": "APU-EXT-01", "desc": "Barandal de Seguridad en Acero Inoxidable para Terrazas", "unit": "ML", "qty": 54.0, "total": 3353.42}, {"block": "2. CARPORT", "code": "APU-EST-02", "desc": "Zapata Aislada Z-1 Concreto Armado f'c=3000 PSI", "unit": "UND", "qty": 6.0, "total": 2400.81}, {"block": "2. CARPORT", "code": "APU-EST-03", "desc": "Zapata Aislada Z-2 Concreto Armado f'c=3000 PSI (1.60x1.60 m)", "unit": "UND", "qty": 2.0, "total": 1662.17}, {"block": "2. CARPORT", "code": "APU-EST-04", "desc": "Zapata Corrida ZC-1 Concreto Armado f'c=3000 PSI", "unit": "ML", "qty": 6.0, "total": 788.79}, {"block": "2. CARPORT", "code": "APU-EST-07", "desc": "Pedestal Estructural PD-1 Concreto Armado (8 #4)", "unit": "UND", "qty": 6.0, "total": 1282.93}, {"block": "2. CARPORT", "code": "APU-EST-08", "desc": "Pedestal Estructural PD-2 Concreto Armado (14 #4)", "unit": "UND", "qty": 2.0, "total": 958.46}, {"block": "2. CARPORT", "code": "APU-EST-09", "desc": "Viga de Cimentación VC-1 Concreto Armado (4 #4)", "unit": "ML", "qty": 5.41, "total": 336.25}, {"block": "2. CARPORT", "code": "APU-EST-11", "desc": "Viga Tensora VT-1 Concreto Armado f'c=3000 PSI", "unit": "ML", "qty": 5.96, "total": 505.9}, {"block": "2. CARPORT", "code": "APU-EST-22", "desc": "Contrapiso / Cascote de Concreto Reforzado con Esperas", "unit": "M2", "qty": 12.56, "total": 823.41}, {"block": "2. CARPORT", "code": "APU-EST-25", "desc": "Muro de Mampostería de Bloque", "unit": "M2", "qty": 7.2, "total": 618.81}, {"block": "3. MURO ENTRADA", "code": "APU-EST-06", "desc": "Zapata Corrida ZC-3 de Muro Perimetral (Concreto Armado)", "unit": "ML", "qty": 6.27, "total": 415.96}, {"block": "3. MURO ENTRADA", "code": "APU-EST-26", "desc": "Muro de Bloque de 6\" (Muro Perimetral Entrada)", "unit": "M2", "qty": 14.24, "total": 648.65}, {"block": "3. MURO ENTRADA", "code": "APU-EXT-08", "desc": "Viga VC-1 de Muro Perimetral", "unit": "ML", "qty": 6.27, "total": 213.52}, {"block": "3. MURO ENTRADA", "code": "APU-PRE-01", "desc": "Corte, Descapote, Excavación y Desalojo con Maquinaria", "unit": "GLB", "qty": 1.0, "total": 892.91}, {"block": "3. MURO ENTRADA", "code": "APU-PUE-12", "desc": "Portón Vehicular Corredizo P-12 (Sin motor — incluye espera eléctrica)", "unit": "UND", "qty": 1.0, "total": 3819.01}], "extras": [{"block": "4. EXTRAS / OPCIONALES", "code": "APU-CAL-01", "desc": "Suministro de Calentadores de Gas LP", "unit": "GLB", "qty": 1.0, "total": 3200.0}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-ABL-01", "desc": "Suministro de Ablandadores y Filtro de Agua bajo Pantry", "unit": "GLB", "qty": 1.0, "total": 1966.66}, {"block": "4. EXTRAS / OPCIONALES", "code": "EXT-PLU-CARP", "desc": "Sistema Pluvial 5,000 L (Plastitank $1,589.00 + cama arena/acc. $340.40 = $1,929.40) + Carport Completo ($15,862.80)", "unit": "GLB", "qty": 1.0, "total": 17792.2}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PAR-04S", "desc": "Suministro Porcelanato Timeless / Gran Formato 1.20x2.80 m", "unit": "M2", "qty": 12.5, "total": 4007.58}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PAR-05S", "desc": "Suministro Enchape Cuarcita Blanco Superior 2 cm", "unit": "M2", "qty": 3.7, "total": 316.99}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PAR-07S", "desc": "Suministro Enchape Piedra Natural Áreas Húmedas", "unit": "M2", "qty": 27.81, "total": 1833.74}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PAR-10S", "desc": "Suministro Porcelanato Cariño Deco Infantas 20x20 cm", "unit": "M2", "qty": 8.86, "total": 789.72}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PIS-01S", "desc": "Suministro Piso Porcelanato Limestone Beige 120x120 cm", "unit": "M2", "qty": 53.08, "total": 5563.47}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PIS-02S", "desc": "Suministro Piso Porcelanato Tipo Madera 20x120 cm", "unit": "M2", "qty": 37.59, "total": 2869.95}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PIS-03S", "desc": "Suministro Piso Porcelanato Limestone 60x120 Antislip", "unit": "M2", "qty": 29.58, "total": 2857.57}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PAR-06", "desc": "Suministro e Instalación de Piedra Natural Tipo Big Sky (70 m²)", "unit": "M2", "qty": 70.0, "total": 4730.49}], "contract_payments_35_20_20_20_5": [113021.77, 51801.65, 51801.65, 51801.64, 14127.72], "blocks": {"main_house": 267186.85, "carport": 9377.53, "entrada": 5990.05}}, "OP2": {"label": "Opción 2 (Techo 291.50 m² — Con Reducción)", "file": "Presupuesto Final Opcion 2 OP3 - Casa Cecilia.xlsx", "pre_discount": 279713.26, "discount": 5850.0, "factor": 0.97908573, "total_base": 273863.23, "total_extras": 45928.37, "grand_total": 319791.6, "payments": [95852.13, 68465.81, 54772.65, 41079.48, 13693.16], "items": [{"block": "1. MAIN HOUSE", "code": "APU-PRE-01", "desc": "Corte, Descapote, Excavación y Desalojo con Maquinaria", "unit": "GLB", "qty": 1.0, "total": 5076.73}, {"block": "1. MAIN HOUSE", "code": "APU-EST-02", "desc": "Zapata Aislada Z-1 Concreto Armado f'c=3000 PSI y Acero Gr. 40", "unit": "UND", "qty": 9.0, "total": 3613.24}, {"block": "1. MAIN HOUSE", "code": "APU-EST-03", "desc": "Zapata Aislada Z-2 Concreto Armado f'c=3000 PSI (1.60x1.60 m)", "unit": "UND", "qty": 4.0, "total": 3335.45}, {"block": "1. MAIN HOUSE", "code": "APU-EST-04", "desc": "Zapata Corrida ZC-1 Concreto Armado f'c=3000 PSI (Muros Casa)", "unit": "ML", "qty": 37.67, "total": 4968.85}, {"block": "1. MAIN HOUSE", "code": "APU-EST-07", "desc": "Pedestal Estructural PD-1 Concreto Armado f'c=3000 PSI (8 #4)", "unit": "UND", "qty": 7.0, "total": 1501.75}, {"block": "1. MAIN HOUSE", "code": "APU-EST-09", "desc": "Viga de Cimentación VC-1 Concreto Armado f'c=3000 PSI (4 #4)", "unit": "ML", "qty": 31.46, "total": 1961.87}, {"block": "1. MAIN HOUSE", "code": "APU-EST-10", "desc": "Viga de Cimentación VC-2 Concreto Armado f'c=3000 PSI (4 #4)", "unit": "ML", "qty": 24.9, "total": 1773.56}, {"block": "1. MAIN HOUSE", "code": "APU-EST-11", "desc": "Viga Tensora VT-1 Concreto Armado f'c=3000 PSI", "unit": "ML", "qty": 34.87, "total": 2969.75}, {"block": "1. MAIN HOUSE", "code": "APU-EST-15", "desc": "Columna de Concreto C-1 f'c=3000 PSI (4 #3 y estribos #2)", "unit": "ML", "qty": 4.4, "total": 300.46}, {"block": "1. MAIN HOUSE", "code": "APU-EST-16", "desc": "Columna de Concreto C-2 f'c=3000 PSI (4 #4 y estribos #2)", "unit": "ML", "qty": 1.22, "total": 86.49}, {"block": "1. MAIN HOUSE", "code": "APU-EST-17", "desc": "Columna de Concreto C-3 f'c=3000 PSI (4 #4 y estribos #2)", "unit": "ML", "qty": 66.37, "total": 5003.17}, {"block": "1. MAIN HOUSE", "code": "APU-EST-19", "desc": "Columna Circular / Especial C-5 f'c=3000 PSI (12 #5)", "unit": "ML", "qty": 12.4, "total": 2425.66}, {"block": "1. MAIN HOUSE", "code": "APU-EST-20", "desc": "Viga Aérea VE-1 Concreto Armado f'c=3000 PSI (8 #4)", "unit": "ML", "qty": 43.68, "total": 7136.57}, {"block": "1. MAIN HOUSE", "code": "APU-EST-21", "desc": "Viga Aérea VE-2 Concreto Armado f'c=3000 PSI (8 #4)", "unit": "ML", "qty": 10.99, "total": 1230.27}, {"block": "1. MAIN HOUSE", "code": "APU-EST-22", "desc": "Contrapiso / Cascote de Concreto Reforzado", "unit": "M2", "qty": 115.11, "total": 7571.59}, {"block": "1. MAIN HOUSE", "code": "APU-EST-23", "desc": "Losa de Entrepiso Tipo Losacero (Área interior 39.04 m²)", "unit": "M2", "qty": 39.04, "total": 3931.17}, {"block": "1. MAIN HOUSE", "code": "APU-EST-24", "desc": "Construcción de Escalera de Concreto Reforzado", "unit": "GLB", "qty": 1.0, "total": 1341.81}, {"block": "1. MAIN HOUSE", "code": "APU-EST-25", "desc": "Muro de Mampostería Reforzada Bloque 8\"x8\"x16\" Relleno con Concreto", "unit": "M2", "qty": 151.5, "total": 13064.27}, {"block": "1. MAIN HOUSE", "code": "APU-EST-27", "desc": "Muro Estructural Panel Emmedue / Covintec con Mortero Proyectado", "unit": "M2", "qty": 103.68, "total": 4031.38}, {"block": "1. MAIN HOUSE", "code": "APU-EST-28", "desc": "Columnas Metálicas Main House (Caja 4\"x4\"x1/8\")", "unit": "GLB", "qty": 1.0, "total": 3867.97}, {"block": "1. MAIN HOUSE", "code": "APU-EST-30", "desc": "Estructura Metálica de Techo Main House (ES-8 y ES-9)", "unit": "GLB", "qty": 1.0, "total": 15004.22}, {"block": "1. MAIN HOUSE", "code": "APU-EST-34", "desc": "Viga de Amarre VA-1 Concreto Armado f'c=3000 PSI", "unit": "ML", "qty": 26.97, "total": 2699.38}, {"block": "1. MAIN HOUSE", "code": "APU-EST-35", "desc": "Estructura Metálica de Entrepiso y Lámina Gavaldeck (Área interior 39.04 m²)", "unit": "M2", "qty": 39.04, "total": 5482.5}, {"block": "1. MAIN HOUSE", "code": "APU-EST-35A", "desc": "Estructura Metálica Portante de Balcón (Vigas HSS)", "unit": "M2", "qty": 82.89, "total": 8565.05}, {"block": "1. MAIN HOUSE", "code": "APU-EST-35B", "desc": "Deck Exterior de Plycem (Plydeck 30 mm) en Balcón sobre viguetas", "unit": "M2", "qty": 82.89, "total": 8292.55}, {"block": "1. MAIN HOUSE", "code": "APU-EST-36", "desc": "Suministro de Pernos de Anclaje, Espárragos y Arandelas ASTM F1554 Gr. 36", "unit": "GLB", "qty": 1.0, "total": 5194.87}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-01", "desc": "Acabado Tipo A: Repello Rústico Tradicional + Pintura de Cal Blanco Hueso", "unit": "M2", "qty": 294.2, "total": 3204.78}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-04", "desc": "Colocación de Porcelanato Gran Formato 1.20x2.80 m (MO + materiales auxiliares)", "unit": "M2", "qty": 12.5, "total": 436.72}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-05", "desc": "Colocación de Enchape Cuarcita Blanco Superior 2 cm (MO + materiales auxiliares)", "unit": "M2", "qty": 3.7, "total": 138.35}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-07", "desc": "Colocación de Enchape / Piedra Natural Áreas Húmedas (MO + materiales auxiliares)", "unit": "M2", "qty": 27.81, "total": 653.82}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-10", "desc": "Colocación de Porcelanato Cariño Deco 20x20 cm (MO + materiales auxiliares)", "unit": "M2", "qty": 8.86, "total": 219.03}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-12", "desc": "Acabado Fino (Pasteado y Lijado) y Pintura General de Paredes (incluye sótano)", "unit": "M2", "qty": 249.44, "total": 2754.77}, {"block": "1. MAIN HOUSE", "code": "APU-PAR-15", "desc": "Pared de Gypsum Completa (Estructura, Lámina, Pasta y Pintura — incluye sótano)", "unit": "M2", "qty": 79.25, "total": 4937.91}, {"block": "1. MAIN HOUSE", "code": "APU-PIS-01", "desc": "Instalación de Piso Porcelanato Limestone 120x120 cm (MO + materiales auxiliares)", "unit": "M2", "qty": 53.08, "total": 1003.12}, {"block": "1. MAIN HOUSE", "code": "APU-PIS-02", "desc": "Instalación de Piso Porcelanato Tipo Madera 20x120 cm (MO + materiales auxiliares)", "unit": "M2", "qty": 37.59, "total": 563.86}, {"block": "1. MAIN HOUSE", "code": "APU-PIS-03", "desc": "Instalación de Piso Porcelanato Limestone 60x120 Antislip (MO + materiales auxiliares)", "unit": "M2", "qty": 29.58, "total": 487.12}, {"block": "1. MAIN HOUSE", "code": "APU-CIE-01A", "desc": "Cielo Raso Gypsum Regular 1/2\" (Áreas secas) con acabado final y pintura", "unit": "M2", "qty": 95.0, "total": 5585.45}, {"block": "1. MAIN HOUSE", "code": "APU-CIE-01B", "desc": "Cielo Raso Gypsum MR 1/2\" (Baños, Cocina y Lavandería)", "unit": "M2", "qty": 39.57, "total": 2445.54}, {"block": "1. MAIN HOUSE", "code": "APU-CIE-02", "desc": "Cielo Raso de PVC Tipo Madera (C2) sobre entramado metálico portante", "unit": "M2", "qty": 176.06, "total": 11721.69}, {"block": "1. MAIN HOUSE", "code": "APU-CIE-03", "desc": "Aislante Térmico y Acústico Espuma Prodex A-10 (C3) bajo cubierta", "unit": "M2", "qty": 12.45, "total": 307.78}, {"block": "1. MAIN HOUSE", "code": "APU-CIE-04", "desc": "Fascia Perimetral de Tablacemento Durock 1/2\", fino thinset y pintura Black Fox", "unit": "ML", "qty": 150.72, "total": 4657.46}, {"block": "1. MAIN HOUSE", "code": "APU-CUB-01", "desc": "Cubierta de Lámina Troquelada Cal. 24 Prepintada Color Blanco con sellos de neopreno", "unit": "M2", "qty": 291.5, "total": 15160.3}, {"block": "1. MAIN HOUSE", "code": "APU-CUB-05", "desc": "Aislante Térmico Reflectivo Prodex en Cubierta de Techo", "unit": "M2", "qty": 134.57, "total": 3097.12}, {"block": "1. MAIN HOUSE", "code": "APU-PUE-01", "desc": "Puerta Principal P-01 en Madera Sólida", "unit": "UND", "qty": 1.0, "total": 1174.25}, {"block": "1. MAIN HOUSE", "code": "APU-PUE-02", "desc": "Puerta P-02 en Madera Sólida", "unit": "UND", "qty": 1.0, "total": 599.49}, {"block": "1. MAIN HOUSE", "code": "APU-PUE-03", "desc": "Puerta Interior P-03 en Madera Sólida", "unit": "UND", "qty": 4.0, "total": 2397.95}, {"block": "1. MAIN HOUSE", "code": "APU-PUE-09", "desc": "Puerta P-09 en Madera Sólida", "unit": "UND", "qty": 2.0, "total": 1198.97}, {"block": "1. MAIN HOUSE", "code": "APU-PUE-10", "desc": "Puerta Metálica P-10", "unit": "UND", "qty": 2.0, "total": 936.84}, {"block": "1. MAIN HOUSE", "code": "APU-PUE-13", "desc": "Puerta / Portón P-13", "unit": "UND", "qty": 1.0, "total": 778.71}, {"block": "1. MAIN HOUSE", "code": "APU-VEN-01", "desc": "Suministro e Instalación de Puertas y Ventanas PVC Nogal (14 unidades, 64.40 m², Vidrio Claro 6 mm y Esquinera de Seguridad 6.38 mm)", "unit": "M2", "qty": 64.4, "total": 18490.33}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-01", "desc": "Conjunto de Gabinetes de Piso de Cocina en Madera Sólida Teka Nogal Claro (MV-01)", "unit": "C/U", "qty": 1.0, "total": 1668.67}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-02", "desc": "Mueble Vinoteca (Espacio previsto — sin suministro ni fabricación)", "unit": "UND", "qty": 0.0, "total": 0.0}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-03", "desc": "Mueble de Isla de Cocina en Madera Sólida Teka (MV-03)", "unit": "C/U", "qty": 1.0, "total": 2385.59}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-04", "desc": "Encimera / Top de Cocina e Isla en Cuarcita Natural Kouro Black de 4 cm", "unit": "ML", "qty": 8.5, "total": 1991.48}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-05", "desc": "Estantes Flotantes de Pared en Madera Sólida Teka Rústica (e=4 cm)", "unit": "C/U", "qty": 1.0, "total": 1044.47}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-06", "desc": "Gabinetes de Piso para Lavandería en Madera Teka (MV-05) con top de cuarcita", "unit": "C/U", "qty": 1.0, "total": 908.5}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-07", "desc": "Mueble Vanitory Baño Master en Madera Teka con top de cuarcita", "unit": "UND", "qty": 1.0, "total": 1044.47}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-08", "desc": "Muebles Vanitory para Baño 1 y Powder Room en Madera Sólida Teka", "unit": "GLB", "qty": 1.0, "total": 1577.21}, {"block": "1. MAIN HOUSE", "code": "APU-MUE-09", "desc": "Closets Concepto Abierto con Cortinas de Bejuco", "unit": "GLB", "qty": 1.0, "total": 2101.29}, {"block": "1. MAIN HOUSE", "code": "APU-TAN-2500", "desc": "Torre metálica 2,500 L ($747.50) + Tanque Plastitank 2,500 L ($605.13) [Cisterna concreto eliminada]", "unit": "GLB", "qty": 1.0, "total": 1324.34}, {"block": "1. MAIN HOUSE", "code": "APU-ELE-01", "desc": "Cajas EMT/PVC, Accesorios y Sistema de Puesta a Tierra", "unit": "GLB", "qty": 1.0, "total": 2495.94}, {"block": "1. MAIN HOUSE", "code": "APU-ELE-02", "desc": "Tubería Eléctrica Conduit PVC Ø1/2\" Durman", "unit": "ML", "qty": 450.0, "total": 518.85}, {"block": "1. MAIN HOUSE", "code": "APU-ELE-03", "desc": "Tubería Eléctrica Conduit PVC Ø3/4\" Durman", "unit": "ML", "qty": 90.0, "total": 141.61}, {"block": "1. MAIN HOUSE", "code": "APU-ELE-04", "desc": "Cableado Eléctrico THHN #12 Viakon (5 Colores)", "unit": "ML", "qty": 6200.0, "total": 15096.38}, {"block": "1. MAIN HOUSE", "code": "APU-ELE-05", "desc": "Cableado Eléctrico Protoduro / TSJ 3x12 AWG Condumex", "unit": "ML", "qty": 200.0, "total": 1941.56}, {"block": "1. MAIN HOUSE", "code": "APU-ELE-06", "desc": "Panel Principal Eléctrico de 36 Espacios y 36 Breakers (31x1P y 5x2P)", "unit": "GLB", "qty": 1.0, "total": 1076.99}, {"block": "1. MAIN HOUSE", "code": "APU-ART-01", "desc": "Montaje, Conexión y Pruebas de Inodoros (Suministro Cliente)", "unit": "UND", "qty": 3.0, "total": 209.3}, {"block": "1. MAIN HOUSE", "code": "APU-ART-02", "desc": "Montaje, Conexión y Pruebas de Lavamanos (Suministro Cliente)", "unit": "UND", "qty": 4.0, "total": 279.07}, {"block": "1. MAIN HOUSE", "code": "APU-ART-06", "desc": "Montaje, Conexión y Pruebas de Fregadero de Cocina (Suministro Cliente)", "unit": "UND", "qty": 1.0, "total": 83.72}, {"block": "1. MAIN HOUSE", "code": "APU-HID-01", "desc": "Sistema Hidrosanitario Completo (Fosa Séptica, Trampas de Grasa y Tuberías PVC/CPVC)", "unit": "GLB", "qty": 1.0, "total": 5450.72}, {"block": "1. MAIN HOUSE", "code": "APU-PLU-01", "desc": "Drenaje Pluvial: Canal y Rejilla de Piedra Cantera y Tuberías PVC Ø6\" y Ø4\"", "unit": "GLB", "qty": 1.0, "total": 1586.9}, {"block": "1. MAIN HOUSE", "code": "APU-ART-ACC", "desc": "Montaje, Conexión y Pruebas de Griferías, Duchas, Fregadero de Lavandería y Accesorios", "unit": "GLB", "qty": 1.0, "total": 489.54}, {"block": "1. MAIN HOUSE", "code": "APU-ART-CAL", "desc": "Mano de Obra de Instalación de Calentadores de Gas LP", "unit": "GLB", "qty": 1.0, "total": 293.73}, {"block": "1. MAIN HOUSE", "code": "APU-ART-ABL", "desc": "Mano de Obra de Instalación de Ablandadores y Filtro de Agua bajo Pantry", "unit": "GLB", "qty": 1.0, "total": 293.73}, {"block": "1. MAIN HOUSE", "code": "APU-GAS-01", "desc": "Red Gas LP Simplificada ($515.00, solo cocina) + Calentador Solar Termosifón ($3,000.00)", "unit": "GLB", "qty": 1.0, "total": 3441.49}, {"block": "1. MAIN HOUSE", "code": "APU-AC-01", "desc": "Suministro e Instalación de Aire Acondicionado 24,000 BTU Marca LG", "unit": "UND", "qty": 3.0, "total": 4252.22}, {"block": "1. MAIN HOUSE", "code": "APU-EXT-01", "desc": "Barandal de Seguridad en Acero Inoxidable para Terrazas", "unit": "ML", "qty": 54.0, "total": 3364.63}, {"block": "2. CARPORT", "code": "APU-EST-02", "desc": "Zapata Aislada Z-1 Concreto Armado f'c=3000 PSI", "unit": "UND", "qty": 6.0, "total": 2408.83}, {"block": "2. CARPORT", "code": "APU-EST-03", "desc": "Zapata Aislada Z-2 Concreto Armado f'c=3000 PSI (1.60x1.60 m)", "unit": "UND", "qty": 2.0, "total": 1667.73}, {"block": "2. CARPORT", "code": "APU-EST-04", "desc": "Zapata Corrida ZC-1 Concreto Armado f'c=3000 PSI", "unit": "ML", "qty": 6.0, "total": 791.43}, {"block": "2. CARPORT", "code": "APU-EST-07", "desc": "Pedestal Estructural PD-1 Concreto Armado (8 #4)", "unit": "UND", "qty": 6.0, "total": 1287.22}, {"block": "2. CARPORT", "code": "APU-EST-08", "desc": "Pedestal Estructural PD-2 Concreto Armado (14 #4)", "unit": "UND", "qty": 2.0, "total": 961.66}, {"block": "2. CARPORT", "code": "APU-EST-09", "desc": "Viga de Cimentación VC-1 Concreto Armado (4 #4)", "unit": "ML", "qty": 5.41, "total": 337.37}, {"block": "2. CARPORT", "code": "APU-EST-11", "desc": "Viga Tensora VT-1 Concreto Armado f'c=3000 PSI", "unit": "ML", "qty": 5.96, "total": 507.59}, {"block": "2. CARPORT", "code": "APU-EST-22", "desc": "Contrapiso / Cascote de Concreto Reforzado con Esperas", "unit": "M2", "qty": 12.56, "total": 826.16}, {"block": "2. CARPORT", "code": "APU-EST-25", "desc": "Muro de Mampostería de Bloque", "unit": "M2", "qty": 7.2, "total": 620.88}, {"block": "3. MURO ENTRADA", "code": "APU-EST-06", "desc": "Zapata Corrida ZC-3 de Muro Perimetral (Concreto Armado)", "unit": "ML", "qty": 6.27, "total": 417.35}, {"block": "3. MURO ENTRADA", "code": "APU-EST-26", "desc": "Muro de Bloque de 6\" (Muro Perimetral Entrada)", "unit": "M2", "qty": 14.24, "total": 650.82}, {"block": "3. MURO ENTRADA", "code": "APU-EXT-08", "desc": "Viga VC-1 de Muro Perimetral", "unit": "ML", "qty": 6.27, "total": 214.24}, {"block": "3. MURO ENTRADA", "code": "APU-PRE-01", "desc": "Corte, Descapote, Excavación y Desalojo con Maquinaria", "unit": "GLB", "qty": 1.0, "total": 895.89}, {"block": "3. MURO ENTRADA", "code": "APU-PUE-12", "desc": "Portón Vehicular Corredizo P-12 (Sin motor — incluye espera eléctrica)", "unit": "UND", "qty": 1.0, "total": 3831.77}], "extras": [{"block": "4. EXTRAS / OPCIONALES", "code": "APU-CAL-01", "desc": "Suministro de Calentadores de Gas LP", "unit": "GLB", "qty": 1.0, "total": 3200.0}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-ABL-01", "desc": "Suministro de Ablandadores y Filtro de Agua bajo Pantry", "unit": "GLB", "qty": 1.0, "total": 1966.66}, {"block": "4. EXTRAS / OPCIONALES", "code": "EXT-PLU-CARP", "desc": "Sistema Pluvial 5,000 L (Plastitank $1,589.00 + cama arena/acc. $340.40 = $1,929.40) + Carport Completo ($15,862.80)", "unit": "GLB", "qty": 1.0, "total": 17792.2}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PAR-04S", "desc": "Suministro Porcelanato Timeless / Gran Formato 1.20x2.80 m", "unit": "M2", "qty": 12.5, "total": 4007.58}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PAR-05S", "desc": "Suministro Enchape Cuarcita Blanco Superior 2 cm", "unit": "M2", "qty": 3.7, "total": 316.99}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PAR-07S", "desc": "Suministro Enchape Piedra Natural Áreas Húmedas", "unit": "M2", "qty": 27.81, "total": 1833.74}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PAR-10S", "desc": "Suministro Porcelanato Cariño Deco Infantas 20x20 cm", "unit": "M2", "qty": 8.86, "total": 789.72}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PIS-01S", "desc": "Suministro Piso Porcelanato Limestone Beige 120x120 cm", "unit": "M2", "qty": 53.08, "total": 5563.47}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PIS-02S", "desc": "Suministro Piso Porcelanato Tipo Madera 20x120 cm", "unit": "M2", "qty": 37.59, "total": 2869.95}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PIS-03S", "desc": "Suministro Piso Porcelanato Limestone 60x120 Antislip", "unit": "M2", "qty": 29.58, "total": 2857.57}, {"block": "4. EXTRAS / OPCIONALES", "code": "APU-PAR-06", "desc": "Suministro e Instalación de Piedra Natural Tipo Big Sky (70 m²)", "unit": "M2", "qty": 70.0, "total": 4730.49}], "contract_payments_35_20_20_20_5": [109545.29, 50208.26, 50208.26, 50208.26, 13693.16], "blocks": {"main_house": 258444.29, "carport": 9408.87, "entrada": 6010.07}}};
+let LANG = 'es';
+let VIEW = 'OP2';
+let ONLY_DIFF = false;
+
+const I18N = {
+  es: {
+    langBtn: '🇺🇸 English',
+    hdrTitle: 'Portal de Presupuestos: Casa Cecilia',
+    hdrSub: 'El Gigante, Tola · Constructora Flores Aburto (RUC: 5610706991000K)',
+    tagOP1: 'Visor 1', titleOP1: 'Opción 1 (V3)', descOP1: 'Techo 335 m² · Gas completo · Desc. −US$ 7,000',
+    tagOP2: 'Visor 2', titleOP2: 'Opción 2 (OP3)', descOP2: 'Techo 291.50 m² · Termosifón solar · Desc. −US$ 5,850',
+    tagCOMP: 'Comparativo', titleCOMP: 'Opción 1 vs. Opción 2', descCOMP: 'Diferencias partida por partida entre ambas opciones',
+    baseLbl: 'Total Base Final (Sin Extras)', preDisc: 'Antes de descuento',
+    extrasLbl: 'Extras / Opcionales', extrasSub: 'Pluvial 5,000 L + Carport Completo + Opcionales',
+    grandLbl: 'Gran Total Referencial', grandSub: 'Base + Extras / Opcionales',
+    itemsLbl: 'Partidas Base', factorLbl: 'Factor desc.',
+    payTitle: 'Plan de Pagos Contractual (sobre Base',
+    paySteps: ['40% Anticipo (Firma)', '18.33% Avalúo 1 (30%)', '18.33% Avalúo 2 (55%)', '18.34% Avalúo 3 (80%)', '5% Entrega Final (100%)'],
+    searchPH: 'Buscar por código (APU-...), descripción o bloque...',
+    allBlocks: 'Todos los bloques',
+    printBtn: 'Imprimir / PDF',
+    onlyDiffBtn: 'Solo partidas con diferencia',
+    thBlock: 'Bloque', thCode: 'Código', thDesc: 'Descripción', thQty: 'Cant.', thUnit: 'Und.', thTotal: 'Total (US$)',
+    thOp1: 'Opción 1 (V3)', thOp2: 'Opción 2 (OP3)', thDiff: 'Dif. (OP2 − OP1)',
+    showing: 'Mostrando', itemsWord: 'partidas', subtotalWord: 'Subtotal filtrado',
+    compKpi1: 'Opción 1 Base (V3, −$7,000)', compKpi1Sub: 'Techo 335 m² · Gas completo',
+    compKpi2: 'Opción 2 Base (OP3, −$5,850)', compKpi2Sub: 'Techo 291.50 m² · Termosifón',
+    compKpi3: 'Ahorro Base (OP2 − OP1)', compKpi3Sub: 'Extras iguales en ambas',
+    compKpi4: 'Gran Total (OP1 / OP2)', compKpi4Sub: 'Base + Pluvial 5kL + Carport + Opc.',
+    ftrText: 'Constructora Flores Aburto · Datos auditados contra presupuestos finales y contratos · 31 dic 2026',
+    blocks: {
+      '1. MAIN HOUSE': '1. Main House',
+      '2. CARPORT': '2. Carport',
+      '3. MURO ENTRADA': '3. Muro Entrada',
+      '4. EXTRAS / OPCIONALES': '4. Extras / Opcionales'
     }
+  },
+  en: {
+    langBtn: '🇪🇸 Español',
+    hdrTitle: 'Budget Portal: Casa Cecilia',
+    hdrSub: 'El Gigante, Tola · Constructora Flores Aburto (RUC: 5610706991000K)',
+    tagOP1: 'Viewer 1', titleOP1: 'Option 1 (V3)', descOP1: '335 m² Roof · Full LP Gas · Disc. −US$ 7,000',
+    tagOP2: 'Viewer 2', titleOP2: 'Option 2 (OP3)', descOP2: '291.50 m² Roof · Solar Thermosiphon · Disc. −US$ 5,850',
+    tagCOMP: 'Comparison', titleCOMP: 'Option 1 vs. Option 2', descCOMP: 'Line-by-line differences between both options',
+    baseLbl: 'Final Base Total (Excl. Extras)', preDisc: 'Before discount',
+    extrasLbl: 'Extras / Optionals', extrasSub: '5,000 L Rainwater + Full Carport + Optionals',
+    grandLbl: 'Reference Grand Total', grandSub: 'Base + Extras / Optionals',
+    itemsLbl: 'Base Line Items', factorLbl: 'Disc. factor',
+    payTitle: 'Contract Payment Schedule (on Base',
+    paySteps: ['40% Down Payment (Signing)', '18.33% Draw 1 (30%)', '18.33% Draw 2 (55%)', '18.34% Draw 3 (80%)', '5% Final Delivery (100%)'],
+    searchPH: 'Search by code (APU-...), description, or block...',
+    allBlocks: 'All blocks',
+    printBtn: 'Print / PDF',
+    onlyDiffBtn: 'Show differences only',
+    thBlock: 'Block', thCode: 'Code', thDesc: 'Description', thQty: 'Qty', thUnit: 'Unit', thTotal: 'Total (US$)',
+    thOp1: 'Option 1 (V3)', thOp2: 'Option 2 (OP3)', thDiff: 'Diff. (OP2 − OP1)',
+    showing: 'Showing', itemsWord: 'items', subtotalWord: 'Filtered subtotal',
+    compKpi1: 'Option 1 Base (V3, −$7,000)', compKpi1Sub: '335 m² Roof · Full LP Gas',
+    compKpi2: 'Option 2 Base (OP3, −$5,850)', compKpi2Sub: '291.50 m² Roof · Thermosiphon',
+    compKpi3: 'Base Savings (OP2 − OP1)', compKpi3Sub: 'Same extras in both',
+    compKpi4: 'Grand Total (OP1 / OP2)', compKpi4Sub: 'Base + 5kL Rainwater + Carport + Opt.',
+    ftrText: 'Constructora Flores Aburto · Audited against final budgets and contracts · Dec 31, 2026',
+    blocks: {
+      '1. MAIN HOUSE': '1. Main House',
+      '2. CARPORT': '2. Carport',
+      '3. MURO ENTRADA': '3. Entry Wall & Gate',
+      '4. EXTRAS / OPCIONALES': '4. Extras / Optionals'
+    }
+  }
+};
 
+const fmt = n => (n < 0 ? '−' : '') + 'US$ ' + Math.abs(Number(n)).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
 
-
-    const bNode = {
-
-      id: b.id, level: 1, code: b.code, title: b.name,
-
-      badge: b.badge || '', note: b.note || '',
-
-      tMat: bMat, tLab: bLab, tSub: bSub, total: bTot,
-
-      color: b.color, accent: b.accent, inBase: b.inBase,
-
-      parentId: 'ROOT', children: chNodes, expanded: false, _h: 84
-
-    };
-
-    nodeMap.set(bNode.id, bNode);
-
-    return bNode;
-
+function applyChrome(){
+  const t = I18N[LANG];
+  document.documentElement.lang = LANG;
+  document.getElementById('langToggle').textContent = t.langBtn;
+  ['hdrTitle','hdrSub','tagOP1','titleOP1','descOP1','tagOP2','titleOP2','descOP2','tagCOMP','titleCOMP','descCOMP','ftrText'].forEach(id=>{
+    document.getElementById(id).textContent = t[id];
   });
-
-
-
-  const root = {
-
-    id: 'ROOT', level: 0, code: 'PRESUPUESTO BASE', title: 'CASA CECILIA',
-
-    tMat: baseMat, tLab: baseLab, tSub: baseSub,
-
-    total: baseTotal, aparteTotal,
-
-    color: '#2D4A3E', accent: '#6ED000', inBase: true,
-
-    parentId: null, children: blockNodes, expanded: true, _h: 96
-
-  };
-
-  nodeMap.set('ROOT', root);
-
-  return root;
-
+  document.getElementById('cardOP1').classList.toggle('active', VIEW==='OP1');
+  document.getElementById('cardOP2').classList.toggle('active', VIEW==='OP2');
+  document.getElementById('cardCOMP').classList.toggle('active', VIEW==='COMP');
 }
 
-
-
-const ROOT = buildTree();
-
-
-
-const COL_GAP = 68;
-
-const ROW_GAP = 20;
-
-const EXPANDED_BRANCH_GAP = 14;
-
-const NODE_W = [252, 260, 268, 305];
-
-let selectedId = null;
-
-
-
-function computeSubtreeHeight(n) {
-
-  const selfH = n._h;
-
-  if (!n.expanded || !n.children.length) {
-
-    n._subH = selfH;
-
-    return selfH;
-
-  }
-
-  let sum = 0;
-
-  for (let i = 0; i < n.children.length; i++) {
-
-    const c = n.children[i];
-
-    sum += computeSubtreeHeight(c);
-
-    if (i > 0) {
-
-      const prev = n.children[i - 1];
-
-      const extra = (prev.expanded || c.expanded) ? EXPANDED_BRANCH_GAP : 0;
-
-      sum += ROW_GAP + extra;
-
-    }
-
-  }
-
-  n._subH = Math.max(selfH, sum);
-
-  return n._subH;
-
+function toggleLang(){
+  LANG = LANG === 'es' ? 'en' : 'es';
+  applyChrome();
+  renderView();
 }
 
-
-
-function assignCoords(n, x, yTop) {
-
-  n._x = x;
-
-  n._w = NODE_W[n.level];
-
-  n._y = yTop + (n._subH - n._h) / 2;
-
-  if (!n.expanded || !n.children.length) return;
-
-  const childX = x + n._w + COL_GAP;
-
-  let childrenSum = 0;
-
-  for (let i = 0; i < n.children.length; i++) {
-
-    childrenSum += n.children[i]._subH;
-
-    if (i > 0) {
-
-      const extra = (n.children[i - 1].expanded || n.children[i].expanded) ? EXPANDED_BRANCH_GAP : 0;
-
-      childrenSum += ROW_GAP + extra;
-
-    }
-
-  }
-
-  let curY = yTop + Math.max(0, (n._subH - childrenSum) / 2);
-
-  for (let i = 0; i < n.children.length; i++) {
-
-    const c = n.children[i];
-
-    assignCoords(c, childX, curY);
-
-    const nextExtra = (i + 1 < n.children.length && (c.expanded || n.children[i + 1].expanded)) ? EXPANDED_BRANCH_GAP : 0;
-
-    curY += c._subH + ROW_GAP + nextExtra;
-
-  }
-
+function selectView(v){
+  VIEW = v;
+  ONLY_DIFF = false;
+  applyChrome();
+  renderView();
 }
 
-
-
-const nodesEl = document.getElementById('nodes');
-
-const edgesEl = document.getElementById('edges');
-
-const stageEl = document.getElementById('stage');
-
-const viewportEl = document.getElementById('viewport');
-
-
-
-function render(focusNodeId = null) {
-
-  const visible = [], edges = [];
-
-  (function walk(n) {
-
-    visible.push(n);
-
-    if (n.expanded && n.children.length) {
-
-      for (const c of n.children) { edges.push([n, c]); walk(c); }
-
-    }
-
-  })(ROOT);
-
-
-
-  const frag = document.createDocumentFragment();
-
-  const elMap = new Map();
-
-  for (const n of visible) {
-
-    const el = document.createElement('div');
-
-    let _hasD = false;
-    {
-      let _k = null;
-      if (n.level === 0) _k = 'ROOT';
-      else if (n.level === 1) _k = 'B||' + n.code;
-      else if (n.level === 2) { const _p = nodeMap.get(n.parentId); if (_p) _k = 'C||' + _p.code + '||' + n.code; }
-      else if (n.level === 3) { const _c = nodeMap.get(n.parentId); const _b = _c ? nodeMap.get(_c.parentId) : null; if (_c && _b) _k = 'I||' + _b.code + '||' + _c.code + '||' + n.code; }
-      if (_k && Object.prototype.hasOwnProperty.call(CMP_B, _k) && Math.abs(CMP_B[_k] - n.total) > 0.01) _hasD = true;
-    }
-    el.className = `node lvl-${n.level}${n.expanded ? ' expanded' : ''}${selectedId === n.id ? ' selected' : ''}${_hasD ? ' has-diff' : ''}`;
-
-    el.style.width = NODE_W[n.level] + 'px';
-
-    if (n.level === 1) el.style.borderLeftColor = n.accent;
-
-
-
-    const pct = (n.inBase && n.level > 0 && ROOT.total > 0) ? ((n.total / ROOT.total) * 100).toFixed(1) + '%' : '';
-
-    let subLine = '';
-
-    if (n.level === 1) {
-
-      const countItems = n.children.reduce((s, c) => s + c.children.length, 0);
-
-      subLine = `<div class="n-sub">${n.children.length} ${n.children.length===1?'cap.':'caps.'} · ${countItems} partidas</div>`;
-
-    } else if (n.level === 2) {
-
-      subLine = `<div class="n-sub">${n.children.length} ${n.children.length===1?'partida':'partidas'}</div>`;
-
-    }
-
-
-
-    const qtyHtml = n.level === 3 ? `<span class="n-qty">${n.qty} ${n.unit}</span>` : '';
-
-    const toggleHtml = n.children.length
-
-      ? `<div class="n-toggle">${n.expanded ? '‹' : '›'}</div>`
-
-      : `<div class="n-toggle" style="font-size:11px;opacity:.75">i</div>`;
-
-
-
+function renderView(){
+  const t = I18N[LANG];
+  const el = document.getElementById('content');
+  if (VIEW === 'OP1' || VIEW === 'OP2') {
+    const d = DATA[VIEW];
+    const rows = d.items.concat(d.extras);
+    const pays = d.contract_payments_40_eq_5 || d.contract_payments_35_20_20_20_5;
+    const payHtml = pays.map((amt,i)=>`<div class="pay-box"><div class="pct">${t.paySteps[i]}</div><div class="amt">${fmt(amt)}</div></div>`).join('');
     el.innerHTML = `
-
-      <div class="n-body">
-
-        <div class="n-top">
-
-          <span class="n-code">${n.code}</span>
-
-          ${n.badge ? `<span class="n-badge">${n.badge}</span>` : ''}
-
-          ${pct ? `<span class="n-pct">${pct}</span>` : ''}
-
-        </div>
-
-        <div class="n-title">${n.title}</div>
-
-        ${subLine}
-
-        ${(() => {
-          let cmpKey = null;
-          if (n.level === 0) cmpKey = 'ROOT';
-          else if (n.level === 1) cmpKey = 'B||' + n.code;
-          else if (n.level === 2) {
-            const p = nodeMap.get(n.parentId);
-            if (p) cmpKey = 'C||' + p.code + '||' + n.code;
-          } else if (n.level === 3) {
-            const ch = nodeMap.get(n.parentId);
-            const bl = ch ? nodeMap.get(ch.parentId) : null;
-            if (ch && bl) cmpKey = 'I||' + bl.code + '||' + ch.code + '||' + n.code;
-          }
-          const hasMatch = cmpKey && Object.prototype.hasOwnProperty.call(CMP_B, cmpKey);
-          if (!hasMatch) {
-            return `<div class="n-price-row">
-              <span class="n-price">${fmt(n.total)}</span>
-              ${qtyHtml}
-            </div>`;
-          }
-          const rightVal = CMP_B[cmpKey];
-          const diff = rightVal - n.total;
-          const diffHtml = Math.abs(diff) > 0.01
-            ? `<span class="dp-diff${diff > 0 ? ' up' : ''}">${diff < 0 ? '−' : '+'}${fmtShort(Math.abs(diff))}</span>`
-            : '';
-          return `<div class="dual-prices">
-            <div class="dp-col">
-              <span class="dp-lbl">Cecilia-V3</span>
-              <span class="dp-val">${fmt(n.total)}</span>
-            </div>
-            <div class="dp-col dp-right">
-              <span class="dp-lbl">CeciliaB${diffHtml}</span>
-              <span class="dp-val">${fmt(rightVal)}</span>
-            </div>
-          </div>
-          ${qtyHtml ? `<div class="n-price-row" style="margin-top:3px;">${qtyHtml}</div>` : ''}`;
-        })()}
-
+      <div class="kpis">
+        <div class="kpi"><div class="lbl">${t.baseLbl}</div><div class="val">${fmt(d.total_base)}</div><div class="sub">${t.preDisc}: ${fmt(d.pre_discount)}</div></div>
+        <div class="kpi"><div class="lbl">${t.extrasLbl}</div><div class="val">${fmt(d.total_extras)}</div><div class="sub">${t.extrasSub}</div></div>
+        <div class="kpi"><div class="lbl">${t.grandLbl}</div><div class="val">${fmt(d.grand_total)}</div><div class="sub">${t.grandSub}</div></div>
+        <div class="kpi"><div class="lbl">${t.itemsLbl}</div><div class="val">${d.items.length}</div><div class="sub">${t.factorLbl}: ${d.factor.toFixed(6)}</div></div>
       </div>
-
-      ${toggleHtml}
-
-    `;
-
-    el.addEventListener('click', (e) => { e.stopPropagation(); onNodeClick(n); });
-
-    elMap.set(n.id, el);
-
-    frag.appendChild(el);
-
-  }
-
-  nodesEl.innerHTML = '';
-
-  nodesEl.appendChild(frag);
-
-
-
-  for (const n of visible) {
-
-    const el = elMap.get(n.id);
-
-    n._h = Math.max(el.offsetHeight, 68);
-
-  }
-
-
-
-  computeSubtreeHeight(ROOT);
-
-  assignCoords(ROOT, 40, 40);
-
-
-
-  let maxX = 0, maxY = 0;
-
-  for (const n of visible) {
-
-    const el = elMap.get(n.id);
-
-    el.style.transform = `translate3d(${n._x}px, ${n._y}px, 0)`;
-
-    maxX = Math.max(maxX, n._x + n._w + 80);
-
-    maxY = Math.max(maxY, n._y + n._h + 80);
-
-  }
-
-
-
-  edgesEl.setAttribute('width', maxX);
-
-  edgesEl.setAttribute('height', maxY);
-
-  edgesEl.innerHTML = edges.map(([p, c]) => {
-
-    const x1 = p._x + p._w, y1 = p._y + p._h / 2;
-
-    const x2 = c._x, y2 = c._y + c._h / 2;
-
-    const dx = (x2 - x1) * 0.52;
-
-    const hl = (selectedId && (c.id === selectedId || p.id === selectedId)) ? ' hl' : '';
-
-    return `<path class="edge-path${hl}" d="M${x1},${y1} C${x1+dx},${y1} ${x2-dx},${y2} ${x2},${y2}"/>`;
-
-  }).join('');
-
-
-
-  if (focusNodeId) {
-
-    const target = nodeMap.get(focusNodeId);
-
-    if (target) panToNode(target);
-
-  }
-
-}
-
-
-
-function onNodeClick(n) {
-
-  selectedId = n.id;
-
-  if (n.children.length) {
-
-    n.expanded = !n.expanded;
-
-    if (n.expanded && n.level === 1 && n.children.length === 1) {
-
-      n.children[0].expanded = true;
-
-    }
-
-    render();
-
-    if (n.expanded && n.children.length) {
-
-      const firstC = n.children[0], lastC = n.children[n.children.length - 1];
-
-      panToPoint(n._x + n._w * 0.65, (firstC._y + lastC._y + lastC._h) / 2);
-
-    } else {
-
-      panToNode(n);
-
-    }
-
+      <div class="panel"><strong>${t.payTitle}: ${fmt(d.total_base)}):</strong><div class="pay-grid">${payHtml}</div></div>
+      <div class="panel">
+        <div class="controls">
+          <input type="text" id="q" placeholder="${t.searchPH}">
+          <select id="blk">
+            <option value="">${t.allBlocks}</option>
+            <option value="1. MAIN HOUSE">${t.blocks['1. MAIN HOUSE']}</option>
+            <option value="2. CARPORT">${t.blocks['2. CARPORT']}</option>
+            <option value="3. MURO ENTRADA">${t.blocks['3. MURO ENTRADA']}</option>
+            <option value="4. EXTRAS / OPCIONALES">${t.blocks['4. EXTRAS / OPCIONALES']}</option>
+          </select>
+          <button class="btn" onclick="window.print()">${t.printBtn}</button>
+        </div>
+        <div style="overflow-x:auto;"><table><thead><tr><th>${t.thBlock}</th><th>${t.thCode}</th><th>${t.thDesc}</th><th class="num">${t.thQty}</th><th>${t.thUnit}</th><th class="num">${t.thTotal}</th></tr></thead><tbody id="tb"></tbody></table></div>
+        <div class="sumline" id="sumline"></div>
+      </div>`;
+    const draw = () => {
+      const q = document.getElementById('q').value.toLowerCase();
+      const b = document.getElementById('blk').value;
+      const f = rows.filter(r=>(!b||r.block===b)&&(!q||(r.code+' '+r.desc+' '+r.block).toLowerCase().includes(q)));
+      document.getElementById('tb').innerHTML = f.map(r=>`<tr><td><span class="blk-tag">${t.blocks[r.block]||r.block}</span></td><td class="code">${r.code}</td><td>${r.desc}</td><td class="num">${Number(r.qty).toLocaleString('en-US',{maximumFractionDigits:2})}</td><td>${r.unit}</td><td class="num"><strong>${fmt(r.total)}</strong></td></tr>`).join('');
+      const s = f.reduce((a,b)=>a+Number(b.total||0),0);
+      document.getElementById('sumline').textContent = `${t.showing} ${f.length} ${t.itemsWord} · ${t.subtotalWord}: ${fmt(s)}`;
+    };
+    document.getElementById('q').oninput = draw;
+    document.getElementById('blk').onchange = draw;
+    draw();
   } else {
-
-    render();
-
-    openDetail(n);
-
+    const d1 = DATA.OP1, d2 = DATA.OP2;
+    const m2 = Object.fromEntries(d2.items.concat(d2.extras).map(r=>[r.code,r]));
+    const rows = [];
+    const seen = new Set();
+    d1.items.concat(d1.extras).forEach(r1=>{
+      seen.add(r1.code);
+      const r2 = m2[r1.code] || {total:0};
+      rows.push({block:r1.block,code:r1.code,desc:r1.desc,t1:r1.total,t2:r2.total,diff:+(r2.total-r1.total).toFixed(2)});
+    });
+    d2.items.concat(d2.extras).forEach(r2=>{
+      if(!seen.has(r2.code)) rows.push({block:r2.block,code:r2.code,desc:r2.desc,t1:0,t2:r2.total,diff:r2.total});
+    });
+    const diffBase = d2.total_base - d1.total_base;
+    el.innerHTML = `
+      <div class="kpis">
+        <div class="kpi"><div class="lbl">${t.compKpi1}</div><div class="val">${fmt(d1.total_base)}</div><div class="sub">${t.compKpi1Sub}</div></div>
+        <div class="kpi"><div class="lbl">${t.compKpi2}</div><div class="val">${fmt(d2.total_base)}</div><div class="sub">${t.compKpi2Sub}</div></div>
+        <div class="kpi"><div class="lbl">${t.compKpi3}</div><div class="val" style="color:var(--green);">${fmt(diffBase)}</div><div class="sub">${t.compKpi3Sub}: ${fmt(d1.total_extras)}</div></div>
+        <div class="kpi"><div class="lbl">${t.compKpi4}</div><div class="val" style="font-size:1.05rem;">$${d1.grand_total.toLocaleString('en-US',{maximumFractionDigits:0})} / $${d2.grand_total.toLocaleString('en-US',{maximumFractionDigits:0})}</div><div class="sub">${t.compKpi4Sub}</div></div>
+      </div>
+      <div class="panel">
+        <div class="controls">
+          <input type="text" id="q" placeholder="${t.searchPH}">
+          <button class="btn" id="onlyDiff">${t.onlyDiffBtn}</button>
+          <button class="btn" onclick="window.print()">${t.printBtn}</button>
+        </div>
+        <div style="overflow-x:auto;"><table><thead><tr><th>${t.thBlock}</th><th>${t.thCode}</th><th>${t.thDesc}</th><th class="num">${t.thOp1}</th><th class="num">${t.thOp2}</th><th class="num">${t.thDiff}</th></tr></thead><tbody id="tb"></tbody></table></div>
+        <div class="sumline" id="sumline"></div>
+      </div>`;
+    const draw = () => {
+      const q = document.getElementById('q').value.toLowerCase();
+      const f = rows.filter(r=>(!ONLY_DIFF||Math.abs(r.diff)>=0.01)&&(!q||(r.code+' '+r.desc+' '+r.block).toLowerCase().includes(q)));
+      document.getElementById('tb').innerHTML = f.map(r=>`<tr><td><span class="blk-tag">${t.blocks[r.block]||r.block}</span></td><td class="code">${r.code}</td><td>${r.desc}</td><td class="num">${fmt(r.t1)}</td><td class="num">${fmt(r.t2)}</td><td class="num ${r.diff<-0.01?'pos':r.diff>0.01?'neg':''}">${Math.abs(r.diff)<0.01?'0.00':fmt(r.diff)}</td></tr>`).join('');
+      const s1=f.reduce((a,b)=>a+b.t1,0), s2=f.reduce((a,b)=>a+b.t2,0);
+      document.getElementById('sumline').textContent = `${f.length} ${t.itemsWord} · ${t.thOp1}: ${fmt(s1)} · ${t.thOp2}: ${fmt(s2)} · ${t.thDiff}: ${fmt(s2-s1)}`;
+    };
+    document.getElementById('q').oninput = draw;
+    document.getElementById('onlyDiff').onclick = function(){ONLY_DIFF=!ONLY_DIFF;this.classList.toggle('active',ONLY_DIFF);draw();};
+    draw();
   }
-
 }
 
-
-
-const sheetBackdrop = document.getElementById('sheetBackdrop');
-
-const detailSheet = document.getElementById('detailSheet');
-
-function openDetail(n) {
-
-  document.getElementById('shCode').textContent = `${n.code} · ${n.blockName} › ${n.chapterName}`;
-
-  document.getElementById('shTitle').textContent = n.title;
-
-  const puTotal = n.uMat + n.uLab + n.uSub;
-
-  const otherCurr = currency === 'USD'
-
-    ? 'C$ ' + (n.total * TC).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
-
-    : 'US$ ' + n.total.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-
-  const pctBase = (n.inBase && ROOT.total > 0) ? ((n.total / ROOT.total) * 100).toFixed(2) + '%' : 'Extra / Opcional';
-
-
-
-  document.getElementById('shGrid').innerHTML = `
-
-    <div class="metric hi"><label>Costo Total (${currency})</label><strong>${fmt(n.total)}</strong></div>
-
-    <div class="metric"><label>Equivalente (${currency==='USD'?'C$':'US$'}, T.C. ${TC})</label><strong>${otherCurr}</strong></div>
-
-    <div class="metric"><label>Cantidad × Unidad</label><strong>${n.qty.toLocaleString('en-US')} ${n.unit}</strong></div>
-
-    <div class="metric"><label>Precio Unitario</label><strong>${fmt(puTotal)}</strong></div>
-
-    <div class="metric"><label>Incidencia Presupuesto Base</label><strong>${pctBase}</strong></div>
-
-    <div class="metric"><label>Capítulo</label><strong style="font-size:12.5px">${n.chapterName}</strong></div>
-
-  `;
-
-  const tot = n.total || 1;
-
-  document.getElementById('shBar').innerHTML = `
-
-    <div style="font-size:11px;font-weight:700;color:var(--ink-2);margin-bottom:6px">Desglose de Costo</div>
-
-    <div class="bar-track">
-
-      <div class="bar-seg" style="width:${(n.tMat/tot)*100}%;background:#2D4A3E"></div>
-
-      <div class="bar-seg" style="width:${(n.tLab/tot)*100}%;background:#6ED000"></div>
-
-      <div class="bar-seg" style="width:${(n.tSub/tot)*100}%;background:#C3912D"></div>
-
-    </div>
-
-    <div class="bar-legend">
-
-      <span><i class="dot" style="background:#2D4A3E"></i>Materiales: <b>${fmt(n.tMat)}</b></span>
-
-      <span><i class="dot" style="background:#6ED000"></i>Mano de Obra: <b>${fmt(n.tLab)}</b></span>
-
-      <span><i class="dot" style="background:#C3912D"></i>Subcontrato: <b>${fmt(n.tSub)}</b></span>
-
-    </div>
-
-  `;
-
-  sheetBackdrop.classList.add('open');
-
-  detailSheet.classList.add('open');
-
-}
-
-function closeDetail() { sheetBackdrop.classList.remove('open'); detailSheet.classList.remove('open'); }
-
-sheetBackdrop.addEventListener('click', closeDetail);
-
-document.getElementById('shClose').addEventListener('click', closeDetail);
-
-
-
-let tx = 20, ty = 20, scale = 0.85;
-
-function applyTransform(smooth = false) {
-
-  stageEl.style.transition = smooth ? 'transform .28s cubic-bezier(.22,1,.36,1)' : 'none';
-
-  stageEl.style.transform = `translate3d(${tx}px, ${ty}px, 0) scale(${scale})`;
-
-}
-
-function panToPoint(wx, wy) {
-
-  tx = viewportEl.clientWidth * 0.35 - wx * scale;
-
-  ty = viewportEl.clientHeight * 0.5 - wy * scale;
-
-  applyTransform(true);
-
-}
-
-function panToNode(n) {
-
-  tx = viewportEl.clientWidth * 0.5 - (n._x + n._w / 2) * scale;
-
-  ty = viewportEl.clientHeight * 0.5 - (n._y + n._h / 2) * scale;
-
-  applyTransform(true);
-
-}
-
-function fitView() {
-
-  const vw = viewportEl.clientWidth, vh = viewportEl.clientHeight;
-
-  let maxX = 0, maxY = 0;
-
-  (function walk(n) {
-
-    maxX = Math.max(maxX, n._x + n._w + 40);
-
-    maxY = Math.max(maxY, n._y + n._h + 40);
-
-    if (n.expanded) n.children.forEach(walk);
-
-  })(ROOT);
-
-  scale = Math.max(0.35, Math.min(1.0, Math.min((vw - 24) / maxX, (vh - 60) / maxY)));
-
-  tx = Math.max(12, (vw - maxX * scale) / 2);
-
-  ty = Math.max(12, (vh - maxY * scale) / 2);
-
-  applyTransform(true);
-
-}
-
-
-
-const pointers = new Map();
-
-let lastPan = null, lastPinchDist = null, lastPinchMid = null;
-
-viewportEl.addEventListener('pointerdown', (e) => {
-
-  if (e.target.closest('.node')) return;
-
-  viewportEl.setPointerCapture(e.pointerId);
-
-  pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
-
-  if (pointers.size === 1) {
-
-    viewportEl.classList.add('dragging');
-
-    lastPan = { x: e.clientX, y: e.clientY };
-
-  } else if (pointers.size === 2) {
-
-    const pts = Array.from(pointers.values());
-
-    lastPinchDist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
-
-    lastPinchMid = { x: (pts[0].x + pts[1].x) / 2, y: (pts[0].y + pts[1].y) / 2 };
-
-  }
-
-});
-
-viewportEl.addEventListener('pointermove', (e) => {
-
-  if (!pointers.has(e.pointerId)) return;
-
-  pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
-
-  if (pointers.size === 1 && lastPan) {
-
-    tx += e.clientX - lastPan.x; ty += e.clientY - lastPan.y;
-
-    lastPan = { x: e.clientX, y: e.clientY };
-
-    applyTransform(false);
-
-  } else if (pointers.size === 2) {
-
-    const pts = Array.from(pointers.values());
-
-    const dist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
-
-    const mid = { x: (pts[0].x + pts[1].x) / 2, y: (pts[0].y + pts[1].y) / 2 };
-
-    if (lastPinchDist) {
-
-      const newScale = Math.max(0.3, Math.min(2.0, scale * (dist / lastPinchDist)));
-
-      const rect = viewportEl.getBoundingClientRect();
-
-      const mx = mid.x - rect.left, my = mid.y - rect.top;
-
-      tx = mx - (mx - tx) * (newScale / scale) + (mid.x - lastPinchMid.x);
-
-      ty = my - (my - ty) * (newScale / scale) + (mid.y - lastPinchMid.y);
-
-      scale = newScale;
-
-      applyTransform(false);
-
-    }
-
-    lastPinchDist = dist; lastPinchMid = mid;
-
-  }
-
-});
-
-function endPointer(e) {
-
-  pointers.delete(e.pointerId);
-
-  if (pointers.size < 2) { lastPinchDist = null; lastPinchMid = null; }
-
-  if (pointers.size === 0) { viewportEl.classList.remove('dragging'); lastPan = null; }
-
-  else if (pointers.size === 1) { const p = Array.from(pointers.values())[0]; lastPan = { x: p.x, y: p.y }; }
-
-}
-
-viewportEl.addEventListener('pointerup', endPointer);
-
-viewportEl.addEventListener('pointercancel', endPointer);
-
-viewportEl.addEventListener('wheel', (e) => {
-
-  e.preventDefault();
-
-  const newScale = Math.max(0.3, Math.min(2.0, scale * (e.deltaY < 0 ? 1.1 : 0.91)));
-
-  const rect = viewportEl.getBoundingClientRect();
-
-  const mx = e.clientX - rect.left, my = e.clientY - rect.top;
-
-  tx = mx - (mx - tx) * (newScale / scale);
-
-  ty = my - (my - ty) * (newScale / scale);
-
-  scale = newScale;
-
-  applyTransform(false);
-
-}, { passive: false });
-
-
-
-function zoomCenter(factor) {
-
-  const vw = viewportEl.clientWidth / 2, vh = viewportEl.clientHeight / 2;
-
-  const newScale = Math.max(0.3, Math.min(2.0, scale * factor));
-
-  tx = vw - (vw - tx) * (newScale / scale);
-
-  ty = vh - (vh - ty) * (newScale / scale);
-
-  scale = newScale;
-
-  applyTransform(true);
-
-}
-
-document.getElementById('btnZoomIn').addEventListener('click', () => zoomCenter(1.22));
-
-document.getElementById('btnZoomOut').addEventListener('click', () => zoomCenter(0.82));
-
-document.getElementById('btnFit').addEventListener('click', fitView);
-
-document.getElementById('btnCollapse').addEventListener('click', () => {
-
-  nodeMap.forEach(n => { if (n.level >= 1) n.expanded = false; });
-
-  ROOT.expanded = true; selectedId = null; render(); fitView();
-
-});
-
-
-
-const currBtn = document.getElementById('currBtn');
-
-currBtn.addEventListener('click', () => {
-
-  currency = currency === 'USD' ? 'NIO' : 'USD';
-
-  currBtn.textContent = currency === 'USD' ? 'US$' : 'C$';
-
-  render();
-
-  if (detailSheet.classList.contains('open') && selectedId) {
-
-    const n = nodeMap.get(selectedId);
-
-    if (n && n.level === 3) openDetail(n);
-
-  }
-
-});
-
-const themeBtn = document.getElementById('themeBtn');
-
-themeBtn.addEventListener('click', () => {
-
-  document.body.classList.toggle('dark');
-
-  themeBtn.textContent = document.body.classList.contains('dark') ? '☀' : '☾';
-
-});
-
-
-
-const searchInput = document.getElementById('searchInput');
-
-const searchClear = document.getElementById('searchClear');
-
-const searchResults = document.getElementById('searchResults');
-
-searchInput.addEventListener('input', () => {
-
-  const q = searchInput.value.trim().toLowerCase();
-
-  searchClear.style.display = q ? 'flex' : 'none';
-
-  if (!q) { searchResults.style.display = 'none'; return; }
-
-  const hits = flatItems.filter(it =>
-
-    it.title.toLowerCase().includes(q) || it.code.toLowerCase().includes(q) ||
-
-    it.chapterName.toLowerCase().includes(q) || it.blockName.toLowerCase().includes(q)
-
-  ).slice(0, 18);
-
-  searchResults.innerHTML = hits.length
-
-    ? hits.map(h => `<div class="sr-item" data-id="${h.id}"><div><div class="sr-name">${h.title}</div><div class="sr-path">${h.code} · ${h.blockName} › ${h.chapterName}</div></div><div class="sr-price">${fmtShort(h.total)}</div></div>`).join('')
-
-    : `<div class="sr-item"><div class="sr-name">Sin resultados para "${q}"</div></div>`;
-
-  searchResults.style.display = 'block';
-
-});
-
-searchResults.addEventListener('click', (e) => {
-
-  const row = e.target.closest('.sr-item');
-
-  if (!row || !row.dataset.id) return;
-
-  const item = nodeMap.get(row.dataset.id);
-
-  if (!item) return;
-
-  let cur = item;
-
-  while (cur && cur.parentId) {
-
-    const p = nodeMap.get(cur.parentId);
-
-    if (p) p.expanded = true;
-
-    cur = p;
-
-  }
-
-  selectedId = item.id;
-
-  searchResults.style.display = 'none';
-
-  searchInput.blur();
-
-  scale = Math.max(scale, 0.85);
-
-  render(item.id);
-
-  setTimeout(() => openDetail(item), 300);
-
-});
-
-searchClear.addEventListener('click', () => {
-
-  searchInput.value = ''; searchClear.style.display = 'none'; searchResults.style.display = 'none';
-
-});
-
-document.addEventListener('click', (e) => {
-
-  if (!e.target.closest('.search-wrap')) searchResults.style.display = 'none';
-
-});
-
-
-
-render();
-
-fitView();
-
-window.addEventListener('resize', () => { render(); fitView(); });
-
+applyChrome();
+renderView();
 </script>
-
 </body>
-
 </html>
-
